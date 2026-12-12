@@ -10,7 +10,7 @@ qualité, coût (latence, mémoire) et souveraineté (aucune donnée ne quitte l
 honnêtement ses limites.
 
 **Stack** : Python · PyTorch · Hugging Face Transformers · PEFT (LoRA) · LangChain · LangGraph ·
-sentence-transformers · DeBERTa-v3 (NLI) · RapidOCR · FastAPI · Docker · GitHub Actions · pytest
+sentence-transformers · DeBERTa-v3 (NLI) · RapidOCR · vLLM · FastAPI · Docker · GitHub Actions · pytest
 
 ## Architecture
 
@@ -108,6 +108,25 @@ les tests remplacent les modèles par des doublures et tournent en quelques seco
 
 23 tickets sur 27 passent par le SLM, les autres sont escaladés directement (intention réservée aux humains ou confiance trop faible). Exactitude du classifieur sur ces tickets : 70.4 %. Appels à une API externe : 0.
 
+### Moteurs d'inférence : vLLM contre Transformers (GPU T4, Qwen2.5-1.5B-Instruct en float16)
+
+Même modèle, **mêmes 54 prompts** (tickets réalistes + contexte RAG figé dans `data/eval/bench_prompts.jsonl`),
+décodage glouton, 200 tokens au plus. vLLM est interrogé par son API compatible OpenAI, en streaming, par 1 à 32
+« utilisateurs » simultanés ; Transformers (le code de l'agent) traite une requête à la fois. Détail :
+[`reports/INFERENCE.md`](reports/INFERENCE.md), script `scripts/bench_inference.py`, notebook `notebooks/bench_inference_colab.ipynb`.
+
+| Moteur | Utilisateurs simultanés | Requêtes/s | Tokens/s (total) | Latence p50 (p90) | 1er token p50 | Mémoire GPU max |
+|---|---|---|---|---|---|---|
+| Transformers | 1 | 0,34 | 26 | 2,63 s (4,71 s) | 0,05 s | 3,3 Go |
+| vLLM | 1 | 0,80 | 63 | 1,10 s (1,83 s) | 0,07 s | 12,3 Go |
+| vLLM | 4 | 2,87 | 224 | 1,17 s (2,04 s) | 0,06 s | 12,3 Go |
+| vLLM | 16 | 8,22 | 644 | 1,60 s (2,73 s) | 0,09 s | 12,4 Go |
+| vLLM | 32 | 11,34 | 895 | 2,27 s (3,98 s) | 0,12 s | 12,4 Go |
+
+Qualité au niveau 1 : chiffres tous présents dans la documentation pour 100 % des réponses avec les deux moteurs,
+similarité avec la fiche de référence 0,608 (Transformers) et 0,605 (vLLM) ; **85 % des réponses sont identiques
+au caractère près**, les autres divergent après quelques mots (noyaux de calcul float16 différents).
+
 ## Ce que montrent les mesures
 
 - **Hors distribution, tout s'effondre.** Tous les classifieurs dépassent 98 % sur le test Bitext, mais
@@ -135,11 +154,25 @@ les tests remplacent les modèles par des doublures et tournent en quelques seco
   acceptées que Qwen2.5-1.5B, mais le juge (Qwen2.5-1.5B) en confirme une plus faible part. Sur CPU, le
   1,5 B produit 1,7 token/s, soit 74 s par ticket : il faudrait un GPU ou un modèle quantifié pour un usage
   réel.
+- **vLLM sert 34 fois plus de requêtes sur le même GPU, à qualité équivalente.** Seul, il répond 2,4 fois
+  plus vite que Transformers (1,1 s contre 2,6 s) ; à 32 utilisateurs simultanés, il traite 11,3 requêtes/s avec
+  une latence médiane de 2,3 s, quand Transformers, qui ne traite qu'une requête à la fois, plafonne à 0,34 requête/s. Le
+  gain vient du regroupement continu des requêtes (*continuous batching*) et du cache des préfixes : le prompt
+  système, commun à toutes les requêtes, est réutilisé (environ 80 % de préfixe trouvé en cache dans le journal).
+- **La mémoire affichée n'est pas la mémoire utile.** vLLM réserve d'emblée 85 % du GPU (12,3 Go, réglable par
+  `--gpu-memory-utilization`) pour son cache KV : 311 000 tokens, soit jusqu'à 76 requêtes de 4 096 tokens en
+  parallèle ; Transformers n'utilise que 3,3 Go mais ne sert qu'un utilisateur à la fois. Pour dimensionner un
+  serveur, il faut raisonner en utilisateurs simultanés et en latence acceptable, pas en mémoire occupée.
+- **Le matériel compte.** Le T4 (2018, architecture Turing) n'a ni bfloat16 ni FlashAttention 2 : vLLM se
+  rabat sur des noyaux Triton. Un GPU plus récent (L4, A10, capacité de calcul ≥ 8) devrait faire mieux ;
+  non mesuré ici. Le démarrage de vLLM (compilation, graphes CUDA) prend 2 min 43 s.
 
 ## Limites et suites
 
 - Jeux d'évaluation petits (54 tickets, 15 réponses annotées) : les écarts de quelques points ne sont pas
   significatifs.
+- Banc d'inférence : un seul GPU (T4) et un seul modèle ; Ollama (modèles quantifiés GGUF, sur CPU) se mesure
+  avec le même client (`--engine openai --server ollama`), pas encore fait.
 - Pistes : vérificateur NLI fine-tuné sur des paires réponse / documentation du domaine, quantification
   (GGUF, int8) pour la latence, fine-tuning du générateur sur des réponses de référence.
 
@@ -180,6 +213,7 @@ python scripts/evaluate_judge.py                   # reports/judge_calibration.j
 python scripts/evaluate_verifier_real.py           # reports/verifier_real.json
 python scripts/evaluate_agent.py --all             # reports/agent_*.json (≈ 1 h sur CPU)
 python scripts/make_report.py                      # reports/RESULTS.md
+python scripts/bench_inference.py prepare          # prompts figés du banc d'inférence ; puis notebooks/bench_inference_colab.ipynb (GPU)
 pytest -q && ruff check .
 ```
 
