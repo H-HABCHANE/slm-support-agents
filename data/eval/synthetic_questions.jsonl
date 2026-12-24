@@ -1,0 +1,108 @@
+{"id": "S-create_account-1", "text": "I need to create an account for my email address, example@domain.com. Can I do that?", "intent": "create_account", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-create_account-2", "text": "I want to sign up for a new account. What are the requirements?", "intent": "create_account", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-create_account-3", "text": "I received a confirmation email, but I'm not sure if the link is still valid. How long is it valid for?", "intent": "create_account", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-create_account-4", "text": "I tried to create an account with my email, but I got an error. What's the problem?", "intent": "create_account", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-registration_problems-1", "text": "I didn't receive the confirmation email after signing up. What should I do?", "intent": "registration_problems", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-registration_problems-2", "text": "I tried to sign up but got 'email already in use'. How do I fix that?", "intent": "registration_problems", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-registration_problems-3", "text": "I entered my email, but it says 'password recovery' is needed. Why is that happening?", "intent": "registration_problems", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-registration_problems-4", "text": "I tried to sign up five times and got blocked. Can I try again later?", "intent": "registration_problems", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-edit_account-1", "text": "Hi, I want to update my email address. How do I do that?", "intent": "edit_account", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-edit_account-2", "text": "Can I change my phone number through the account profile?", "intent": "edit_account", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-edit_account-3", "text": "I need to update my date of birth. What's the process?", "intent": "edit_account", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-edit_account-4", "text": "Is it possible to change my name on file?", "intent": "edit_account", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-switch_account-1", "text": "Hey, I want to switch to my business account. How do I do that?", "intent": "switch_account", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-switch_account-2", "text": "I accidentally logged into my personal account. Can I switch back to my business one?", "intent": "switch_account", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-switch_account-3", "text": "Can I switch between my personal and business accounts? I’m trying to access the right one for my orders.", "intent": "switch_account", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-switch_account-4", "text": "Is there a way to switch accounts without having to log out and in again?", "intent": "switch_account", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-delete_account-1", "text": "Hey support, I want to delete my account. Can you tell me what the process is and how long it will take?", "intent": "delete_account", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-delete_account-2", "text": "Hi, I'm trying to delete my account but I'm not sure if it's possible. What are the requirements for deleting an account?", "intent": "delete_account", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-delete_account-3", "text": "Can I delete my account? I've been trying to find the option but I'm not sure where it is. Also, what happens if I have pending orders or refunds?", "intent": "delete_account", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-delete_account-4", "text": "I want to delete my account, but I'm worried about the 14-day wait period. What if I change my mind during that time?", "intent": "delete_account", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-recover_password-1", "text": "Hey, I forgot my password. How do I reset it?", "intent": "recover_password", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-recover_password-2", "text": "I can't log in because I've forgotten my password. Can I recover it?", "intent": "recover_password", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-recover_password-3", "text": "Forgot my password! What's the process to reset it?", "intent": "recover_password", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-recover_password-4", "text": "I'm having trouble logging in. My password doesn't work anymore. How can I get a new one?", "intent": "recover_password", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-cancel_order-1", "text": "Hi, I want to cancel my order. It's still in 'Preparing' status, so I think I can do it through the Account section. Can you confirm that cancelling is possible at this stage?", "intent": "cancel_order", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-cancel_order-2", "text": "Hello, I need to cancel my order. It was listed as 'Received' when I placed it, so I believe I can cancel it before it's shipped. Can I do that through the Orders section?", "intent": "cancel_order", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-cancel_order-3", "text": "Hi there, I'm trying to cancel my order but it's already been shipped. I was under the impression that once it's shipped, you can't cancel it. Is that correct?", "intent": "cancel_order", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-cancel_order-4", "text": "Can I cancel my order? It's status is 'Shipped' now, but I'm worried about the delivery. I was told that once it's shipped, you can't cancel, but I want to make sure.", "intent": "cancel_order", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-check_cancellation_fee-1", "text": "I want to cancel my order, but I'm not sure if there's a fee. What's the policy?", "intent": "check_cancellation_fee", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-check_cancellation_fee-2", "text": "Can I cancel my order before it's shipped? I'm trying to decide if I should proceed with the product.", "intent": "check_cancellation_fee", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-check_cancellation_fee-3", "text": "My order was cancelled after the 14-day withdrawal period. Will I get a refund for the current year?", "intent": "check_cancellation_fee", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-check_cancellation_fee-4", "text": "I ordered a custom-made item and am wondering if there's a cancellation fee if I cancel after production has started.", "intent": "check_cancellation_fee", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-contact_customer_service-1", "text": "Yes, I'd like to contact customer service. Can I chat with someone or should I call?", "intent": "contact_customer_service", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-contact_customer_service-2", "text": "Hi, I have a question about my order. Can you help me with that?", "intent": "contact_customer_service", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-contact_customer_service-3", "text": "Hello, I need to reach out to customer service. I'm having trouble with my recent purchase.", "intent": "contact_customer_service", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-contact_customer_service-4", "text": "Hello, I'm writing to inquire about your customer service hours. Are you available Monday to Friday?", "intent": "contact_customer_service", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-contact_human_agent-1", "text": "Yes, I'd like to speak to a human agent. Can you connect me as soon as possible? I need to resolve this issue quickly.", "intent": "contact_human_agent", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-contact_human_agent-2", "text": "Hello, I'm having trouble with my order. Can I talk to a human representative? I've tried the chatbot, but I need someone to help me personally.", "intent": "contact_human_agent", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-contact_human_agent-3", "text": "I'm not sure how to proceed with my return. I'll speak to a human agent to get the correct information. When will they be available?", "intent": "contact_human_agent", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-contact_human_agent-4", "text": "I need to talk to a human agent. The chatbot isn't helpful, and I don't want to wait any longer. Please connect me as soon as possible.", "intent": "contact_human_agent", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-delivery_options-1", "text": "context: customer messages that could be sent to a shop's help page, based on the delivery options section", "intent": "delivery_options", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-delivery_options-2", "text": "task: generate 4 different messages that a customer might send, which the help page section would answer", "intent": "delivery_options", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-delivery_options-3", "text": "format: natural, conversational, in French", "intent": "delivery_options", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-delivery_options-4", "text": "tone: friendly, inquisitive, helpful", "intent": "delivery_options", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-delivery_period-1", "text": "I ordered a product last week, but it hasn't arrived yet. When can I expect it?", "intent": "delivery_period", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-delivery_period-2", "text": "My order was supposed to arrive in 3 days, but it's still not here. What's the situation?", "intent": "delivery_period", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-delivery_period-3", "text": "I'm worried my package is going to be late. The delivery period says 5 days, but it's been 4. What's happening?", "intent": "delivery_period", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-delivery_period-4", "text": "I placed my order early in the morning, but the delivery period says it should arrive the same day. Why is it taking longer?", "intent": "delivery_period", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-complaint-1", "text": "Hi, I'm writing to report an issue with my recent order. I received the product, but it's damaged and doesn't match the description. I need to escalate this to a human agent to resolve it properly.", "intent": "complaint", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-complaint-2", "text": "I'm disappointed with the response I received regarding my complaint. I've been in touch with the support team, but I haven't gotten a clear answer yet. I need to speak to a human agent to get this resolved within 10 bus", "intent": "complaint", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-complaint-3", "text": "I'm not satisfied with the solution provided for my complaint. I've followed up multiple times, but the issue hasn't been resolved. I need to contact the NovaShop mediation service to ensure this is handled properly.", "intent": "complaint", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-complaint-4", "text": "I've been trying to get help with my complaint, but I'm not getting a satisfactory response. I need to escalate this to a human agent to ensure it's addressed within the 10 business day resolution period.", "intent": "complaint", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-review-1", "text": "I left a review for my product, but it hasn’t been published yet. Why hasn’t it appeared?", "intent": "review", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-review-2", "text": "Can I leave a review for the service I received? I saw a link in the delivery email, but I’m not sure how to use it.", "intent": "review", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-review-3", "text": "My product review was submitted, but I haven’t seen it on the website yet. Is there a delay?", "intent": "review", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-review-4", "text": "I want to leave a review, but I’m not sure if I can review the product or the service. Which one should I choose?", "intent": "review", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-get_invoice-1", "text": "Here are four different messages that customers might send, along with the relevant responses from the help section:  1. **Customer Message:**", "intent": "get_invoice", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-get_invoice-2", "text": "I need an invoice for my order. When will it be ready?", "intent": "get_invoice", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-get_invoice-3", "text": "**Response:**", "intent": "get_invoice", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-get_invoice-4", "text": "Invoices are available as PDF in Account > Orders > Download invoice once the order has shipped. Guest customers receive the invoice by email after shipping. Business customers can add a company name and VAT numberbefore", "intent": "get_invoice", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-check_invoice-1", "text": "Hi, I’m trying to check my invoice but the total amount doesn’t match what was in my order confirmation email. Can you help me verify this?", "intent": "check_invoice", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-check_invoice-2", "text": "Hey, I received my invoice, but the VAT amount seems off. I want to make sure it’s correct—how do I check it against my order?", "intent": "check_invoice", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-check_invoice-3", "text": "Hello, I’m not sure if the invoice is correct because the payment method listed doesn’t match what I paid. Could you help me compare it with my order confirmation?", "intent": "check_invoice", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-check_invoice-4", "text": "Hi there, I noticed there’s an error in my invoice. The order number doesn’t match the one in my email. I need to report this before the 60-day deadline.", "intent": "check_invoice", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-place_order-1", "text": "Can I place an order without creating an account?", "intent": "place_order", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-place_order-2", "text": "Will I receive a confirmation email after I check out?", "intent": "place_order", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-place_order-3", "text": "Can I order as a guest if I don't have an account?", "intent": "place_order", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-place_order-4", "text": "What is the format of the order number I will receive?", "intent": "place_order", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-change_order-1", "text": "I want to change the quantity of one of the items in my order. Can I do that?", "intent": "change_order", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-change_order-2", "text": "Can I update the number of items I ordered? My order is still in 'Received' status.", "intent": "change_order", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-change_order-3", "text": "Is it possible to adjust the options for a product I ordered? The status is 'Received'.", "intent": "change_order", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-change_order-4", "text": "I need to change the quantity of an item. Is that allowed while the order is still in 'Received' status?", "intent": "change_order", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-track_order-1", "text": "Hi, I want to track my order. Where can I find the status?", "intent": "track_order", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-track_order-2", "text": "Can I track my order without being logged in?", "intent": "track_order", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-track_order-3", "text": "My order is still showing as 'Preparing' and I'm worried it's not moving forward. What does that mean?", "intent": "track_order", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-track_order-4", "text": "I received the email with a tracking link, but I'm not sure how to use it. Can you help?", "intent": "track_order", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-check_payment_methods-1", "text": "Can I pay in 3 installments for my order?", "intent": "check_payment_methods", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-check_payment_methods-2", "text": "Is cash on delivery an option for my purchase?", "intent": "check_payment_methods", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-check_payment_methods-3", "text": "Which payment methods are accepted by NovaShop?", "intent": "check_payment_methods", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-check_payment_methods-4", "text": "Do I need to pay the full amount upfront for my order?", "intent": "check_payment_methods", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-payment_issue-1", "text": "Hi, I tried to pay for my order but it was declined. What should I do?", "intent": "payment_issue", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-payment_issue-2", "text": "My payment was declined, and I’m not sure why. Can you help me check if it’s a problem with my card or 3D Secure?", "intent": "payment_issue", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-payment_issue-3", "text": "I’m getting a message that my payment is pending. Will it be released automatically after 7 days?", "intent": "payment_issue", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-payment_issue-4", "text": "I accidentally paid twice for the same order. Is the second charge going to be refunded?", "intent": "payment_issue", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-check_refund_policy-1", "text": "Hi, I'm trying to return an item I bought from NovaShop. Can I get a full refund if it's still in its original packaging and unused?", "intent": "check_refund_policy", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-check_refund_policy-2", "text": "Hey, I'm not sure if I like the product I ordered. I want to return it, but I'm worried about the shipping costs. Do I have to pay for return shipping?", "intent": "check_refund_policy", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-check_refund_policy-3", "text": "Hello, I've received my item, but it's not what I expected. Can I return it for a full refund? Are there any exceptions I need to be aware of?", "intent": "check_refund_policy", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-check_refund_policy-4", "text": "I'm trying to return a product I bought from NovaShop. It's within 30 days of delivery, and I've kept it in its original packaging. Can I get a refund?", "intent": "check_refund_policy", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-get_refund-1", "text": "Hi, I want to return an item I bought. How do I get a refund?", "intent": "get_refund", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-get_refund-2", "text": "Can I get a refund for the item I returned? It was defective, and I want my money back including the shipping cost.", "intent": "get_refund", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-get_refund-3", "text": "I’ve shipped the returned item, but I’m not sure if I did everything right. How long will it take for the refund?", "intent": "get_refund", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-get_refund-4", "text": "I need to return an item, but I’m not sure how to start the process. Can you walk me through it?", "intent": "get_refund", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-track_refund-1", "text": "Hi, I’m trying to track my refund for order #123456. I’ve waited 10 days, and it hasn’t shown up on my bank statement yet. Can you check on it for me?", "intent": "track_refund", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-track_refund-2", "text": "Hello, I’m not seeing my refund for order #789012 in the Account > Orders > Returns section. It’s been 8 days, and I’m worried it might not be processed. What should I do next?", "intent": "track_refund", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-track_refund-3", "text": "Hey, I need help tracking my refund for order #345678. The status says it’s been issued, but my bank hasn’t picked it up yet. Is there a way to get more details?", "intent": "track_refund", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-track_refund-4", "text": "Hi there, I’ve waited over a week for my refund for order #901234 to appear. It’s not showing on my statement. I’m concerned it might be delayed. Can you help me check?", "intent": "track_refund", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-set_up_shipping_address-1", "text": "Yes, I want to set up a shipping address. How do I do that?", "intent": "set_up_shipping_address", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-set_up_shipping_address-2", "text": "I need to add a new shipping address. Where can I find the option?", "intent": "set_up_shipping_address", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-set_up_shipping_address-3", "text": "I want to use a different address for shipping. Can I save that?", "intent": "set_up_shipping_address", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-set_up_shipping_address-4", "text": "I already have a shipping address saved. How do I make it the default?", "intent": "set_up_shipping_address", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-change_shipping_address-1", "text": "I need to change the shipping address for my order. Can I do that?", "intent": "change_shipping_address", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-change_shipping_address-2", "text": "Can I update the shipping address for my order? It's still in 'Received' status.", "intent": "change_shipping_address", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-change_shipping_address-3", "text": "My shipping address is wrong. How can I correct it before the order is shipped?", "intent": "change_shipping_address", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-change_shipping_address-4", "text": "Is it possible to change the shipping address for my order? The status is 'Received'.", "intent": "change_shipping_address", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-newsletter_subscription-1", "text": "Hi there, I’d like to unsubscribe from the newsletter. How long does it take for my request to take effect?", "intent": "newsletter_subscription", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-newsletter_subscription-2", "text": "Can I cancel my newsletter subscription through my account? I’ve heard there’s an option in the preferences section.", "intent": "newsletter_subscription", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-newsletter_subscription-3", "text": "I clicked the unsubscribe link at the bottom of the latest newsletter. Will I be removed from the mailing list immediately?", "intent": "newsletter_subscription", "model": "Qwen3-4B-Q4_K_M"}
+{"id": "S-newsletter_subscription-4", "text": "I’m interested in the NovaShop Plus membership. Does it come with free returns and Express delivery?", "intent": "newsletter_subscription", "model": "Qwen3-4B-Q4_K_M"}

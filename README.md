@@ -76,6 +76,18 @@ les tests remplacent les modèles par des doublures et tournent en quelques seco
 | texte + intention réelle (plafond) | vectoriel | 81.5 % | 100.0 % | 0.898 | 18.8 ms |
 | texte + intention réelle (plafond) | vectoriel + reranking | 90.7 % | 100.0 % | 0.954 | 411.9 ms |
 
+### Le RAG vaut-il mieux qu'une recherche par mots-clés ?
+
+Requête : texte seul. Critère : bonne section dans les 3 premiers résultats. Intervalles à 95 %, calculés par intention.
+
+| Recherche | Tickets réalistes (n=54) | Écart avec les mots-clés | Questions écrites par un LLM (n=108) | Écart avec les mots-clés |
+|---|---|---|---|---|
+| Mots-clés (BM25) | 69 % | référence | 88 % | référence |
+| Vectorielle | **87 %** | **+19 points** (+6 à +31), p = 0,034 | 92 % | +4 points (-4 à +11), p = 0,47 |
+| Vectorielle + reranking | 89 % | +20 points (+7 à +33), p = 0,034 | 94 % | +6 points (+1 à +13), p = 0,19 |
+
+Les p sont corrigées pour les deux comparaisons (Holm). Détail : [`reports/FIABILITE.md`](reports/FIABILITE.md).
+
 ### Calibration des vérificateurs (38 cas : moitié fidèles, moitié aux chiffres modifiés)
 
 | Vérificateur | Méthode | Accepte les réponses fidèles | Rejette les réponses fausses | Exactitude équilibrée |
@@ -139,6 +151,13 @@ au caractère près**, les autres divergent après quelques mots (noyaux de calc
 - **Le reranking n'a pas été retenu.** Le cross-encoder améliore le premier résultat quand l'intention est
   ajoutée à la requête, mais pas le hit@3 (les 3 passages donnés au SLM) et il multiplie la latence de la
   recherche par 20 à 30. Il reste disponible (`kb.rerank: true`).
+- **Le RAG bat les mots-clés sur les tickets réalistes, mais des questions générées l'auraient peut-être caché.**
+  Sur 108 questions écrites par Qwen3-4B à partir de la documentation, l'écart tombe de 19 à 4 points. Ces questions
+  reprennent davantage les mots de la documentation (40 % contre 27 %), ce qui peut aider la recherche par mots-clés.
+  **C'est un indice, pas une preuve** : la différence entre les deux jeux donne p = 0,06, et p = 0,19 sans les
+  8 questions mal formées.
+- **54 tickets ne suffisent pas pour départager deux bons systèmes.** Il faudrait environ 245 questions indépendantes
+  pour détecter un écart de 10 points, et près de 1 000 pour 5 points.
 - **Un juge SLM n'est fiable qu'à partir de 1,5 B paramètres.** SmolLM2-360M et Qwen2.5-0.5B répondent
   presque toujours la même chose (exactitude équilibrée ≈ 50 %). La formulation du prompt compte aussi
   (94,7 % contre 81,6 % pour le même modèle).
@@ -173,6 +192,9 @@ au caractère près**, les autres divergent après quelques mots (noyaux de calc
   significatifs.
 - Banc d'inférence : un seul GPU (T4) et un seul modèle ; Ollama (modèles quantifiés GGUF, sur CPU) se mesure
   avec le même client (`--engine openai --server ollama`), pas encore fait.
+- Évaluation avec des utilisateurs : le protocole, la page et l'analyse sont prêts ([`study/`](study/README.md)), mais
+  **l'étude n'a pas encore été menée**. Elle mesurera le temps, les réponses justes et les erreurs de l'assistant que
+  personne ne remarque.
 - Pistes : vérificateur NLI fine-tuné sur des paires réponse / documentation du domaine, quantification
   (GGUF, int8) pour la latence, fine-tuning du générateur sur des réponses de référence.
 
@@ -209,6 +231,8 @@ python scripts/train_baseline.py                   # TF-IDF (20 s)
 python scripts/train_lora.py --max-train 4000      # LoRA sur CPU (~15 min), ou notebooks/finetune_lora_colab.ipynb sur GPU
 python scripts/evaluate_classifiers.py             # reports/classification.json
 python scripts/evaluate_retrieval.py               # reports/retrieval.json
+python scripts/generate_questions.py               # questions écrites par un LLM (serveur llama.cpp sur le port 8091)
+python scripts/evaluate_reliability.py             # reports/FIABILITE.md : RAG contre mots-clés, incertitude
 python scripts/evaluate_judge.py                   # reports/judge_calibration.json
 python scripts/evaluate_verifier_real.py           # reports/verifier_real.json
 python scripts/evaluate_agent.py --all             # reports/agent_*.json (≈ 1 h sur CPU)
@@ -226,9 +250,12 @@ src/support_agent/
   kb.py           base de connaissances, découpage, embeddings, recherche (LangChain)
   llm.py          SLM local (Transformers) exposé comme modèle de chat LangChain
   grounding.py    vérificateurs : NLI + contrôle des chiffres, ou juge SLM
+  stats.py        intervalles, comparaisons appariées, taille d'échantillon
+  study.py        analyse de l'étude utilisateur
   graph.py        orchestration multi-agents (LangGraph)
   api.py          API FastAPI
 scripts/          entraînement, évaluations, rapport
 notebooks/        fine-tuning LoRA sur GPU (Colab)
+study/            étude utilisateur : protocole, tâches, page hors ligne
 tests/            pytest (doublures de modèles, pas de téléchargement de SLM sauf le test NLI marqué « slow »)
 ```

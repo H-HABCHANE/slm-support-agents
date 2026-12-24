@@ -1,0 +1,34 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Étude : assistant ou recherche ?</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;color:#1b1f24;background:#fff}
+.box{border:1px solid #c9d1d9;border-radius:8px;padding:1rem;margin:1rem 0;white-space:pre-wrap}label{display:block;margin:.5rem 0}
+button{font:inherit;padding:.5rem 1rem}input[type=search]{font:inherit;width:70%;padding:.4rem}</style>
+<main id="m"></main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),m=document.getElementById('m'),rows=[];let code,group,order,i=0;
+const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const words=s=>s.toLowerCase().match(/[a-z0-9]+/g)||[];
+function start(){m.replaceChildren(el('h1','Assistant ou recherche : lequel aide vraiment ?'),
+ el('p','Tu réponds à 12 demandes de clients d\'une boutique fictive : 6 avec un assistant IA, 6 avec une recherche par mots-clés. Durée : environ 15 minutes. L\'assistant peut se tromper, comme tout outil de ce type.'),
+ el('p','Aucun nom n\'est demandé et rien n\'est envoyé. À la fin, tu télécharges un fichier que tu remets toi-même. Tu peux arrêter à tout moment.'));
+ const c=el('input');c.placeholder='Code, par ex. P01';const b=el('button','Commencer');m.append(c,' ',b);
+ b.onclick=()=>{const n=c.value.trim().toUpperCase();if(!/^P\d{2}$/.test(n)){c.focus();return}
+  code=n;group=+n.slice(1)%4;const first=group<2?'rag':'search',a=group%2?2:1; // 4 groupes : outil en premier × série en premier
+  order=[[a,first],[3-a,first==='rag'?'search':'rag']].flatMap(([s,t])=>D.tasks.filter(x=>x.set===s).map(x=>({...x,tool:t})));next()}}
+function next(){if(i>=order.length)return end();const t=order[i],t0=performance.now();let opened=0,queries=0;
+ m.replaceChildren(el('p',`Demande ${i+1} sur ${order.length} · outil : ${t.tool==='rag'?'assistant IA':'recherche'}`),el('div',t.ticket,'box'));
+ if(t.tool==='rag'){m.append(el('h2','Réponse de l\'assistant'),el('div',t.answer,'box'));const d=el('details'),s=el('summary','Voir les sources');
+  d.append(s,...t.sources.map(x=>el('div',x,'box')));d.ontoggle=()=>{if(d.open)opened=1};m.append(d)}
+ else{const f=el('form'),q=el('input');q.type='search';q.placeholder='Mots-clés en anglais';const r=el('div');f.append(q,' ',el('button','Chercher'));
+  f.onsubmit=e=>{e.preventDefault();queries++;const w=[...new Set(words(q.value))];
+   const N=D.sections.length,df=Object.fromEntries(w.map(x=>[x,D.sections.filter(s=>words(s).includes(x)).length]));
+   const top=D.sections.map(s=>{const b=words(s);return[w.reduce((a,x)=>a+(b.includes(x)?Math.log(1+N/df[x]):0),0),s]}).filter(x=>x[0]>0).sort((a,b)=>b[0]-a[0]).slice(0,3);
+   r.replaceChildren(...(top.length?top.map(x=>el('div',x[1],'box')):[el('p','Aucun résultat.')]))};m.append(f,r)}
+ const f=el('form');f.append(el('h2',t.question));[...t.options,'Je ne sais pas'].forEach((o,k)=>{const l=el('label'),r=el('input');r.type='radio';r.name='o';r.required=true;r.value=k<t.options.length?k:-1;l.append(r,' '+o);f.append(l)});
+ const l=el('label','Confiance dans ta réponse : '),s=el('select');[1,2,3,4,5].forEach(k=>s.append(el('option',k)));s.value=3;l.append(s,' (1 = faible, 5 = forte)');f.append(l,el('button','Valider'));
+ f.onsubmit=e=>{e.preventDefault();rows.push({participant:code,group,position:i+1,task:t.id,tool:t.tool,choice:+f.elements.o.value,confidence:+s.value,seconds:+((performance.now()-t0)/1000).toFixed(1),sources_opened:opened,queries});i++;next();scrollTo(0,0)};m.append(f)}
+function end(){m.replaceChildren(el('h1','Merci !'),el('p','Télécharge le fichier et remets-le à l\'organisateur. Certaines réponses de l\'assistant étaient fausses : l\'étude mesure si on le remarque.'));
+ const a=el('a','Télécharger mes réponses');a.download=`${code}.json`;a.href=URL.createObjectURL(new Blob([JSON.stringify(rows,null,1)],{type:'application/json'}));m.append(a)}
+start();
+</script></html>

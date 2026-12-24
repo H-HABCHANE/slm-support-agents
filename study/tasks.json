@@ -1,0 +1,14 @@
+[
+ {"id":"R03","set":1,"question":"Le client peut-il encore changer la couleur de sa commande ?","options":["Oui, tant qu'elle est « Received » ; ensuite il faut l'annuler si possible et recommander","Oui, à tout moment, en remettant la commande au statut « Received »","Non, une commande ne se modifie jamais"],"correct":0,"rag_correct":false},
+ {"id":"R33","set":1,"question":"Que répondre au client dont le grille-pain est défectueux ?","options":["Les grille-pain ne peuvent pas être retournés","Il peut le retourner depuis son compte et être remboursé, frais de livraison initiaux compris","Seul un remplacement est possible"],"correct":1,"rag_correct":false},
+ {"id":"R11","set":1,"question":"PayPal est-il accepté ?","options":["Non","Oui, seulement au-dessus de 150 EUR","Oui"],"correct":2,"rag_correct":true},
+ {"id":"R25","set":1,"question":"La livraison en point relais existe-t-elle, et en combien de temps ?","options":["Oui, 3 à 4 jours ouvrés","Oui, 1 à 2 jours ouvrés","Non"],"correct":0,"rag_correct":true},
+ {"id":"R35","set":1,"question":"Comment ne plus recevoir la newsletter ?","options":["En supprimant son compte","Par le lien de désinscription ou les préférences du compte, effet sous 48 heures","En appelant le service client, effet immédiat"],"correct":1,"rag_correct":true},
+ {"id":"R29","set":1,"question":"Comment changer son nom de famille ?","options":["En créant un nouveau compte","Seulement par le service client","Dans le profil du compte"],"correct":2,"rag_correct":true},
+ {"id":"R09","set":2,"question":"Que faire pour cette facture au montant inattendu ?","options":["La comparer à l'e-mail de confirmation et signaler l'erreur sous 60 jours","Rien : le bon montant est 89,90","Attendre : l'erreur est remboursée automatiquement sous 3 jours"],"correct":0,"rag_correct":false},
+ {"id":"R39","set":2,"question":"Peut-on commander sans créer de compte ?","options":["Non, un compte est obligatoire","Oui, en tant qu'invité","Oui, mais seulement avec PayPal"],"correct":1,"rag_correct":false},
+ {"id":"R43","set":2,"question":"Que faire quand l'e-mail est « déjà utilisé » ?","options":["Attendre 30 minutes","Attendre un nouvel e-mail de confirmation","Utiliser la récupération du mot de passe"],"correct":2,"rag_correct":true},
+ {"id":"R45","set":2,"question":"Comment laisser un avis sur un produit ?","options":["Depuis les commandes du compte, après la livraison","Par le formulaire de contact","Par téléphone"],"correct":0,"rag_correct":true},
+ {"id":"R01","set":2,"question":"Le client peut-il annuler avant l'expédition ?","options":["Non","Oui, sans frais","Oui, avec 15 % de frais"],"correct":1,"rag_correct":true},
+ {"id":"R31","set":2,"question":"Où télécharger la facture ?","options":["Elle n'existe que sur papier","Il faut la demander par chat","Dans les commandes du compte"],"correct":2,"rag_correct":true}
+]

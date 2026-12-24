@@ -1,0 +1,975 @@
+{
+ "real": {
+  "n": 54,
+  "n_intents": 27,
+  "systems": {
+   "mots-clés (BM25)": {
+    "hits": 37,
+    "hit@3": 0.6851851851851852,
+    "wilson95": [
+     0.5525655506756104,
+     0.7932071941136352
+    ],
+    "cluster95": [
+     0.5370370370370371,
+     0.8148148148148148
+    ]
+   },
+   "vectorielle": {
+    "hits": 47,
+    "hit@3": 0.8703703703703703,
+    "wilson95": [
+     0.7557826967018287,
+     0.9357627928766622
+    ],
+    "cluster95": [
+     0.7777777777777778,
+     0.9444444444444444
+    ]
+   },
+   "vectorielle + reranking": {
+    "hits": 48,
+    "hit@3": 0.8888888888888888,
+    "wilson95": [
+     0.7780529887240111,
+     0.9480697753334044
+    ],
+    "cluster95": [
+     0.7962962962962963,
+     0.9629629629629629
+    ]
+   }
+  },
+  "vs_reference": {
+   "vectorielle": {
+    "gain": 0.18518518518518517,
+    "ci95": [
+     0.05555555555555555,
+     0.3148148148148148
+    ],
+    "only_system": 13,
+    "only_reference": 3,
+    "p": 0.01953125,
+    "p_holm": 0.03369140625
+   },
+   "vectorielle + reranking": {
+    "gain": 0.2037037037037037,
+    "ci95": [
+     0.07407407407407407,
+     0.3333333333333333
+    ],
+    "only_system": 14,
+    "only_reference": 3,
+    "p": 0.016845703125,
+    "p_holm": 0.03369140625
+   }
+  },
+  "overlap": 0.26741797297352854
+ },
+ "synthetic": {
+  "n": 108,
+  "n_intents": 27,
+  "systems": {
+   "mots-clés (BM25)": {
+    "hits": 95,
+    "hit@3": 0.8796296296296297,
+    "wilson95": [
+     0.8048913475902059,
+     0.9282893603530934
+    ],
+    "cluster95": [
+     0.7962962962962963,
+     0.9444444444444444
+    ]
+   },
+   "vectorielle": {
+    "hits": 99,
+    "hit@3": 0.9166666666666666,
+    "wilson95": [
+     0.8491709374670631,
+     0.9555395956414361
+    ],
+    "cluster95": [
+     0.8518518518518519,
+     0.9722222222222222
+    ]
+   },
+   "vectorielle + reranking": {
+    "hits": 102,
+    "hit@3": 0.9444444444444444,
+    "wilson95": [
+     0.8840656314411645,
+     0.9742922705412346
+    ],
+    "cluster95": [
+     0.8981481481481481,
+     0.9814814814814815
+    ]
+   }
+  },
+  "vs_reference": {
+   "vectorielle": {
+    "gain": 0.037037037037037035,
+    "ci95": [
+     -0.037037037037037035,
+     0.1111111111111111
+    ],
+    "only_system": 9,
+    "only_reference": 5,
+    "p": 0.46484375,
+    "p_holm": 0.46484375
+   },
+   "vectorielle + reranking": {
+    "gain": 0.06481481481481481,
+    "ci95": [
+     0.009259259259259259,
+     0.12962962962962962
+    ],
+    "only_system": 9,
+    "only_reference": 2,
+    "p": 0.09375,
+    "p_holm": 0.1875
+   }
+  },
+  "overlap": 0.3991153659626311
+ },
+ "bias": {
+  "gain_difference": 0.14814814814814814,
+  "p": 0.06219689015549223,
+  "ci95": [
+   0.018518518518518517,
+   0.28703703703703703
+  ]
+ },
+ "bias_without_malformed": {
+  "gain_difference": 0.1217948717948718,
+  "p": 0.18459077046147693,
+  "ci95": [
+   -0.041666666666666664,
+   0.27884615384615385
+  ],
+  "removed": 8
+ },
+ "discordance": 0.3148148148148148,
+ "sample_size": {
+  "5": 987,
+  "10": 245,
+  "20": 60
+ },
+ "details": {
+  "real": {
+   "R01": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R02": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 0,
+    "vectorielle + reranking": 1
+   },
+   "R03": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R04": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 0
+   },
+   "R05": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 0
+   },
+   "R06": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R07": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R08": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R09": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 0,
+    "vectorielle + reranking": 1
+   },
+   "R10": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R11": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R12": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R13": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R14": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R15": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R16": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 0,
+    "vectorielle + reranking": 0
+   },
+   "R17": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R18": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R19": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R20": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 0,
+    "vectorielle + reranking": 1
+   },
+   "R21": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 0
+   },
+   "R22": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R23": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R24": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 0,
+    "vectorielle + reranking": 1
+   },
+   "R25": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 0,
+    "vectorielle + reranking": 1
+   },
+   "R26": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R27": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R28": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R29": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R30": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R31": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R32": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R33": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 0,
+    "vectorielle + reranking": 1
+   },
+   "R34": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R35": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R36": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R37": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R38": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R39": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 0
+   },
+   "R40": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R41": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R42": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R43": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R44": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R45": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R46": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R47": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R48": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R49": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R50": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R51": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R52": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R53": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "R54": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 0
+   }
+  },
+  "synthetic": {
+   "S-create_account-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-create_account-2": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-create_account-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-create_account-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-registration_problems-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-registration_problems-2": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-registration_problems-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-registration_problems-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-edit_account-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-edit_account-2": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-edit_account-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-edit_account-4": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-switch_account-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-switch_account-2": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-switch_account-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-switch_account-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-delete_account-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-delete_account-2": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-delete_account-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-delete_account-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-recover_password-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-recover_password-2": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-recover_password-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-recover_password-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-cancel_order-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-cancel_order-2": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-cancel_order-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-cancel_order-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-check_cancellation_fee-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-check_cancellation_fee-2": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-check_cancellation_fee-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-check_cancellation_fee-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-contact_customer_service-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-contact_customer_service-2": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 0,
+    "vectorielle + reranking": 0
+   },
+   "S-contact_customer_service-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-contact_customer_service-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-contact_human_agent-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-contact_human_agent-2": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-contact_human_agent-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 0,
+    "vectorielle + reranking": 1
+   },
+   "S-contact_human_agent-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-delivery_options-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-delivery_options-2": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 0,
+    "vectorielle + reranking": 0
+   },
+   "S-delivery_options-3": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-delivery_options-4": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 0,
+    "vectorielle + reranking": 1
+   },
+   "S-delivery_period-1": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-delivery_period-2": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-delivery_period-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-delivery_period-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-complaint-1": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 0
+   },
+   "S-complaint-2": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-complaint-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-complaint-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-review-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-review-2": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-review-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-review-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-get_invoice-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 0,
+    "vectorielle + reranking": 0
+   },
+   "S-get_invoice-2": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-get_invoice-3": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 0,
+    "vectorielle + reranking": 0
+   },
+   "S-get_invoice-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-check_invoice-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-check_invoice-2": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-check_invoice-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-check_invoice-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-place_order-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-place_order-2": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-place_order-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-place_order-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-change_order-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-change_order-2": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-change_order-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-change_order-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-track_order-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-track_order-2": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-track_order-3": {
+    "mots-clés (BM25)": 0,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-track_order-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-check_payment_methods-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-check_payment_methods-2": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 0,
+    "vectorielle + reranking": 1
+   },
+   "S-check_payment_methods-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-check_payment_methods-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 0,
+    "vectorielle + reranking": 0
+   },
+   "S-payment_issue-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-payment_issue-2": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-payment_issue-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-payment_issue-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-check_refund_policy-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-check_refund_policy-2": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-check_refund_policy-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-check_refund_policy-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-get_refund-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-get_refund-2": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-get_refund-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-get_refund-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-track_refund-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-track_refund-2": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-track_refund-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-track_refund-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-set_up_shipping_address-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-set_up_shipping_address-2": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-set_up_shipping_address-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-set_up_shipping_address-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-change_shipping_address-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-change_shipping_address-2": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-change_shipping_address-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-change_shipping_address-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-newsletter_subscription-1": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-newsletter_subscription-2": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-newsletter_subscription-3": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 1,
+    "vectorielle + reranking": 1
+   },
+   "S-newsletter_subscription-4": {
+    "mots-clés (BM25)": 1,
+    "vectorielle": 0,
+    "vectorielle + reranking": 1
+   }
+  }
+ }
+}

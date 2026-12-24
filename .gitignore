@@ -8,3 +8,7 @@ models/*/checkpoints/
 *.safetensors
 !models/lora-intent/adapter_model.safetensors
 !models/lora-intent-aug/adapter_model.safetensors
+
+# étude utilisateur : page générée et réponses des participants (jamais publiées)
+study/etude.html
+study/reponses/

@@ -6,7 +6,9 @@ puis découpés en morceaux. Les embeddings sont calculés en local (all-MiniLM-
 
 from __future__ import annotations
 
+import math
 import re
+from collections import Counter
 from functools import lru_cache
 from pathlib import Path
 from typing import Any
@@ -76,6 +78,33 @@ class RerankRetriever(BaseRetriever):
         scores = self.reranker.predict([(query, d.page_content) for d in candidates])
         ranked = sorted(zip(scores, range(len(candidates)), candidates, strict=True), key=lambda t: (-t[0], t[1]))
         return [d for _, _, d in ranked[: self.k]]
+
+
+WORD_RE = re.compile(r"[a-z0-9]+")
+
+
+class BM25Retriever(BaseRetriever):
+    """Recherche par mots-clés (BM25), sans modèle : la référence à battre avant de justifier un RAG vectoriel."""
+
+    docs: list[Document]
+    k: int = 3
+    k1: float = 1.5
+    b: float = 0.75
+
+    def _get_relevant_documents(self, query: str, *, run_manager=None) -> list[Document]:
+        bags = [Counter(WORD_RE.findall(d.page_content.lower())) for d in self.docs]
+        sizes = [sum(c.values()) for c in bags]
+        mean = sum(sizes) / len(sizes)
+        scores = [0.0] * len(bags)
+        for w in set(WORD_RE.findall(query.lower())):
+            df = sum(w in c for c in bags)
+            if not df:
+                continue
+            idf = math.log(1 + (len(bags) - df + 0.5) / (df + 0.5))
+            for i, c in enumerate(bags):
+                scores[i] += idf * c[w] * (self.k1 + 1) / (c[w] + self.k1 * (1 - self.b + self.b * sizes[i] / mean))
+        order = sorted(range(len(bags)), key=lambda i: (-scores[i], i))
+        return [self.docs[i] for i in order[: self.k] if scores[i] > 0]
 
 
 @lru_cache(maxsize=1)
