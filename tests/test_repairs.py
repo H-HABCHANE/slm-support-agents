@@ -65,6 +65,8 @@ def index():
 def test_finding_stops_before_the_repair():
     assert finding(CASES[0].text) == "FLOOR BEAM CORRODED AT FS 380"
     assert finding("ANGLE CRACKED AT FRAME 23, CORRECTIVE ACTION: REPLACED") == "ANGLE CRACKED AT FRAME 23"
+    atr = "WO 1 NR 2 HEAVY CHECK COE/MAJOR REPAIR: FLOORBEAM CORRODED AT FRAME 25. CORRECTIVE ACTION: REPAIRED"
+    assert finding(atr).endswith("FLOORBEAM CORRODED AT FRAME 25")  # « MAJOR REPAIR » est une catégorie, pas l'action
     assert finding("REPLACED SHEAR TIE") == "REPLACED SHEAR TIE"  # rien d'autre à garder
 
 
