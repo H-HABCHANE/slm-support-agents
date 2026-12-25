@@ -12,3 +12,6 @@ models/*/checkpoints/
 # étude utilisateur : page générée et réponses des participants (jamais publiées)
 study/etude.html
 study/reponses/
+
+# tickets du Jira public d'Apache et vecteurs calculés (à retélécharger, jamais republiés)
+data/jira/
