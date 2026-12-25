@@ -139,7 +139,28 @@ Qualité au niveau 1 : chiffres tous présents dans la documentation pour 100 % 
 similarité avec la fiche de référence 0,608 (Transformers) et 0,605 (vLLM) ; **85 % des réponses sont identiques
 au caractère près**, les autres divergent après quelques mots (noyaux de calcul float16 différents).
 
+### Retrouver une anomalie déjà résolue (vrais tickets Jira)
+
+À partir d'un nouveau ticket et de son log, l'outil propose les anomalies **déjà résolues** qui lui ressemblent, montre les
+erreurs et méthodes communes aux deux logs, et suggère les composants à examiner.
+
+Mesure sur 38 616 tickets « Bug » du Jira public d'Apache (HDFS, Kafka, HBase, Hadoop). Vérité terrain : 198 doublons
+déclarés par les développeurs et dont l'original était déjà résolu. Chaque ticket n'est comparé qu'aux tickets résolus avant
+sa création (4 076 candidats en médiane). La méthode a été réglée sur un cinquième projet, YARN, puis figée avant la mesure.
+
+| Recherche | 1er résultat | 5 premiers | 10 premiers | Écart sur les 5 premiers |
+|---|---|---|---|---|
+| Mots-clés (BM25) | 39 % | 54 % | 59 % | référence |
+| Sens (embeddings) | 33 % | 56 % | 64 % | +2 points (-5 à +10), p = 0,69 |
+| **Fusion des deux** | 39 % | **62 %** | **73 %** | **+8 points** (+3 à +13), p = 0,009 |
+
+Composant touché, sur 1 600 tickets récents : le bon est dans les 3 premières propositions pour **77 %** des tickets, contre
+43 % en proposant toujours les composants les plus fréquents. Détail : [`reports/ANOMALIES.md`](reports/ANOMALIES.md).
+
 ## Ce que montrent les mesures
+
+- **Sur des tickets techniques, le sens seul ne bat pas les mots-clés.** Les noms de classes et d'erreurs sont déjà de très
+  bons mots-clés. Les deux recherches trouvent des tickets différents : c'est leur fusion qui apporte un gain.
 
 - **Hors distribution, tout s'effondre.** Tous les classifieurs dépassent 98 % sur le test Bitext, mais
   tombent entre 44 % et 69 % sur les tickets écrits à la main. Le LoRA entraîné sur Bitext brut fait même
@@ -188,6 +209,10 @@ au caractère près**, les autres divergent après quelques mots (noyaux de calc
 
 ## Limites et suites
 
+- Anomalies similaires : 38 % des originaux ne sont pas dans les 5 premiers. Seuls les doublons reliés dans Jira comptent ;
+  une proposition utile mais non déclarée est comptée fausse. Les textes et composants sont ceux d'aujourd'hui, parfois
+  modifiés après l'ouverture du ticket. L'outil propose des pistes, il ne diagnostique pas ; il n'est pas relié à l'agent.
+
 - Jeux d'évaluation petits (54 tickets, 15 réponses annotées) : les écarts de quelques points ne sont pas
   significatifs.
 - Banc d'inférence : un seul GPU (T4) et un seul modèle ; Ollama (modèles quantifiés GGUF, sur CPU) se mesure
@@ -223,6 +248,12 @@ curl -F "text=Do you deliver to pickup points?" http://localhost:8000/tickets
 docker build -t support-agent . && docker run -p 8000:8000 -v hf-cache:/models-cache support-agent
 ```
 
+```bash
+# Anomalies déjà résolues : télécharger les tickets, calculer les vecteurs, chercher
+python scripts/fetch_jira.py HDFS && python scripts/embed_jira.py HDFS
+python scripts/search_incidents.py HDFS --title "DataNode fails to start" --log erreur.log
+```
+
 ## Reproduire les résultats
 
 ```bash
@@ -233,6 +264,9 @@ python scripts/evaluate_classifiers.py             # reports/classification.json
 python scripts/evaluate_retrieval.py               # reports/retrieval.json
 python scripts/generate_questions.py               # questions écrites par un LLM (serveur llama.cpp sur le port 8091)
 python scripts/evaluate_reliability.py             # reports/FIABILITE.md : RAG contre mots-clés, incertitude
+python scripts/fetch_jira.py                       # tickets publics d'Apache (quelques minutes)
+python scripts/embed_jira.py                       # vecteurs sur CPU (≈ 35 min)
+python scripts/evaluate_incidents.py               # reports/ANOMALIES.md : anomalies déjà résolues
 python scripts/evaluate_judge.py                   # reports/judge_calibration.json
 python scripts/evaluate_verifier_real.py           # reports/verifier_real.json
 python scripts/evaluate_agent.py --all             # reports/agent_*.json (≈ 1 h sur CPU)
@@ -251,6 +285,7 @@ src/support_agent/
   llm.py          SLM local (Transformers) exposé comme modèle de chat LangChain
   grounding.py    vérificateurs : NLI + contrôle des chiffres, ou juge SLM
   stats.py        intervalles, comparaisons appariées, taille d'échantillon
+  incidents.py    recherche d'anomalies déjà résolues (tickets Jira et logs)
   study.py        analyse de l'étude utilisateur
   graph.py        orchestration multi-agents (LangGraph)
   api.py          API FastAPI

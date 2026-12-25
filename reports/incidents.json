@@ -1,0 +1,7814 @@
+{
+ "projects": {
+  "HDFS": {
+   "tickets": 7299,
+   "resolved": 69,
+   "opened": 201
+  },
+  "KAFKA": {
+   "tickets": 9359,
+   "resolved": 56,
+   "opened": 177
+  },
+  "HBASE": {
+   "tickets": 13536,
+   "resolved": 36,
+   "opened": 106
+  },
+  "HADOOP": {
+   "tickets": 8422,
+   "resolved": 37,
+   "opened": 141
+  }
+ },
+ "resolved": {
+  "n": 198,
+  "groups": 185,
+  "candidates_median": 4076.5,
+  "keywords": {
+   "hit@1": 0.3888888888888889,
+   "hit@5": 0.5404040404040404,
+   "hit@10": 0.5909090909090909,
+   "mrr@10": 0.4516414141414142,
+   "hit@5_ci95": [
+    0.46828487324282114,
+    0.6113989637305699
+   ]
+  },
+  "vectors": {
+   "hit@1": 0.3333333333333333,
+   "hit@5": 0.5606060606060606,
+   "hit@10": 0.6363636363636364,
+   "mrr@10": 0.4390171556838224,
+   "hit@5_ci95": [
+    0.48756218905472637,
+    0.6326530612244898
+   ],
+   "gain": 0.020202020202020204,
+   "gain_ci95": [
+    -0.052090150523560204,
+    0.09547738693467336
+   ],
+   "p": 0.6908154592270387,
+   "p_holm": 0.6908154592270387
+  },
+  "fusion": {
+   "hit@1": 0.3888888888888889,
+   "hit@5": 0.6212121212121212,
+   "hit@10": 0.7323232323232324,
+   "mrr@10": 0.4972402597402597,
+   "hit@5_ci95": [
+    0.5532994923857868,
+    0.6875076219512194
+   ],
+   "gain": 0.08080808080808081,
+   "gain_ci95": [
+    0.03045300722965698,
+    0.13131313131313133
+   ],
+   "p": 0.0042997850107494625,
+   "p_holm": 0.008599570021498925
+  },
+  "with_log": {
+   "n": 89,
+   "groups": 83,
+   "candidates_median": 3837.0,
+   "keywords": {
+    "hit@1": 0.42696629213483145,
+    "hit@5": 0.5617977528089888,
+    "hit@10": 0.5955056179775281,
+    "mrr@10": 0.48445692883895125,
+    "hit@5_ci95": [
+     0.45555555555555555,
+     0.6703296703296703
+    ]
+   },
+   "vectors": {
+    "hit@1": 0.30337078651685395,
+    "hit@5": 0.5056179775280899,
+    "hit@10": 0.550561797752809,
+    "mrr@10": 0.3970483324415908,
+    "hit@5_ci95": [
+     0.4065934065934066,
+     0.6046944581890147
+    ],
+    "gain": -0.056179775280898875,
+    "gain_ci95": [
+     -0.17391304347826086,
+     0.05747126436781609
+    ],
+    "p": 0.4584270786460677,
+    "p_holm": 0.53369140625
+   },
+   "fusion": {
+    "hit@1": 0.3707865168539326,
+    "hit@5": 0.6179775280898876,
+    "hit@10": 0.7078651685393258,
+    "mrr@10": 0.4822677010879258,
+    "hit@5_ci95": [
+     0.5217391304347826,
+     0.7159090909090909
+    ],
+    "gain": 0.056179775280898875,
+    "gain_ci95": [
+     -0.02247191011235955,
+     0.1348314606741573
+    ],
+    "p": 0.266845703125,
+    "p_holm": 0.53369140625
+   }
+  },
+  "without_log": {
+   "n": 109,
+   "groups": 103,
+   "candidates_median": 4173.0,
+   "keywords": {
+    "hit@1": 0.3577981651376147,
+    "hit@5": 0.5229357798165137,
+    "hit@10": 0.5871559633027523,
+    "mrr@10": 0.4248470948012233,
+    "hit@5_ci95": [
+     0.42342342342342343,
+     0.6203703703703703
+    ]
+   },
+   "vectors": {
+    "hit@1": 0.3577981651376147,
+    "hit@5": 0.6055045871559633,
+    "hit@10": 0.7064220183486238,
+    "mrr@10": 0.47328527741371784,
+    "hit@5_ci95": [
+     0.5046728971962616,
+     0.7000233644859809
+    ],
+    "gain": 0.08256880733944955,
+    "gain_ci95": [
+     -0.009433962264150943,
+     0.17757009345794392
+    ],
+    "p": 0.13704314784260788,
+    "p_holm": 0.13704314784260788
+   },
+   "fusion": {
+    "hit@1": 0.4036697247706422,
+    "hit@5": 0.6238532110091743,
+    "hit@10": 0.7522935779816514,
+    "mrr@10": 0.5094655599242756,
+    "hit@5_ci95": [
+     0.5283018867924528,
+     0.7156267760006491
+    ],
+    "gain": 0.10091743119266056,
+    "gain_ci95": [
+     0.037037037037037035,
+     0.16964285714285715
+    ],
+    "p": 0.007049647517624119,
+    "p_holm": 0.014099295035248238
+   }
+  },
+  "by_project": {
+   "HDFS": {
+    "keywords": 0.463768115942029,
+    "vectors": 0.5652173913043478,
+    "fusion": 0.5942028985507246
+   },
+   "KAFKA": {
+    "keywords": 0.5535714285714286,
+    "vectors": 0.4642857142857143,
+    "fusion": 0.5892857142857143
+   },
+   "HBASE": {
+    "keywords": 0.6111111111111112,
+    "vectors": 0.6944444444444444,
+    "fusion": 0.6944444444444444
+   },
+   "HADOOP": {
+    "keywords": 0.5945945945945946,
+    "vectors": 0.5675675675675675,
+    "fusion": 0.6486486486486487
+   }
+  }
+ },
+ "opened": {
+  "n": 625,
+  "groups": 555,
+  "candidates_median": 4356.0,
+  "keywords": {
+   "hit@1": 0.4208,
+   "hit@5": 0.5808,
+   "hit@10": 0.6384,
+   "mrr@10": 0.490624126984127,
+   "hit@5_ci95": [
+    0.5390749601275917,
+    0.6210898268197936
+   ]
+  },
+  "vectors": {
+   "hit@1": 0.3712,
+   "hit@5": 0.592,
+   "hit@10": 0.6736,
+   "mrr@10": 0.4698552380952381,
+   "hit@5_ci95": [
+    0.5509554140127388,
+    0.632
+   ],
+   "gain": 0.0112,
+   "gain_ci95": [
+    -0.029174603759287713,
+    0.05211726384364821
+   ],
+   "p": 0.640217989100545,
+   "p_holm": 0.640217989100545
+  },
+  "fusion": {
+   "hit@1": 0.4208,
+   "hit@5": 0.6496,
+   "hit@10": 0.7264,
+   "mrr@10": 0.5190838095238095,
+   "hit@5_ci95": [
+    0.6107594936708861,
+    0.6873039903359052
+   ],
+   "gain": 0.0688,
+   "gain_ci95": [
+    0.04081549422379065,
+    0.09682663690476188
+   ],
+   "p": 4.999750012499375e-05,
+   "p_holm": 9.99950002499875e-05
+  },
+  "with_log": {
+   "n": 245,
+   "groups": 225,
+   "candidates_median": 4356.0,
+   "keywords": {
+    "hit@1": 0.40816326530612246,
+    "hit@5": 0.5551020408163265,
+    "hit@10": 0.6040816326530613,
+    "mrr@10": 0.47139293812763206,
+    "hit@5_ci95": [
+     0.4936382742293942,
+     0.6178861788617886
+    ]
+   },
+   "vectors": {
+    "hit@1": 0.3306122448979592,
+    "hit@5": 0.5265306122448979,
+    "hit@10": 0.6040816326530613,
+    "mrr@10": 0.41907677356656947,
+    "hit@5_ci95": [
+     0.4666666666666667,
+     0.5882352941176471
+    ],
+    "gain": -0.02857142857142857,
+    "gain_ci95": [
+     -0.09090909090909091,
+     0.0326530612244898
+    ],
+    "p": 0.44002799860006997,
+    "p_holm": 0.44002799860006997
+   },
+   "fusion": {
+    "hit@1": 0.37551020408163266,
+    "hit@5": 0.5959183673469388,
+    "hit@10": 0.6857142857142857,
+    "mrr@10": 0.46914156138645935,
+    "hit@5_ci95": [
+     0.5371900826446281,
+     0.6556016597510373
+    ],
+    "gain": 0.04081632653061224,
+    "gain_ci95": [
+     0.0,
+     0.0816410170625626
+    ],
+    "p": 0.07404629768511574,
+    "p_holm": 0.14809259537023148
+   }
+  },
+  "without_log": {
+   "n": 380,
+   "groups": 343,
+   "candidates_median": 4379.0,
+   "keywords": {
+    "hit@1": 0.42894736842105263,
+    "hit@5": 0.5973684210526315,
+    "hit@10": 0.6605263157894737,
+    "mrr@10": 0.5030231829573935,
+    "hit@5_ci95": [
+     0.5449868064906624,
+     0.6494873148637008
+    ]
+   },
+   "vectors": {
+    "hit@1": 0.3973684210526316,
+    "hit@5": 0.6342105263157894,
+    "hit@10": 0.718421052631579,
+    "mrr@10": 0.5025939849624059,
+    "hit@5_ci95": [
+     0.58311345646438,
+     0.6832460732984293
+    ],
+    "gain": 0.03684210526315789,
+    "gain_ci95": [
+     -0.0158311345646438,
+     0.08793969849246232
+    ],
+    "p": 0.2033898305084746,
+    "p_holm": 0.2033898305084746
+   },
+   "fusion": {
+    "hit@1": 0.45,
+    "hit@5": 0.6842105263157895,
+    "hit@10": 0.7526315789473684,
+    "mrr@10": 0.5512834168755222,
+    "hit@5_ci95": [
+     0.636604774535809,
+     0.7310704960835509
+    ],
+    "gain": 0.0868421052631579,
+    "gain_ci95": [
+     0.04891304347826087,
+     0.12432468182468183
+    ],
+    "p": 4.999750012499375e-05,
+    "p_holm": 9.99950002499875e-05
+   }
+  },
+  "by_project": {
+   "HDFS": {
+    "keywords": 0.5771144278606966,
+    "vectors": 0.6169154228855721,
+    "fusion": 0.6467661691542289
+   },
+   "KAFKA": {
+    "keywords": 0.5423728813559322,
+    "vectors": 0.5310734463276836,
+    "fusion": 0.5932203389830508
+   },
+   "HBASE": {
+    "keywords": 0.5849056603773585,
+    "vectors": 0.5660377358490566,
+    "fusion": 0.6509433962264151
+   },
+   "HADOOP": {
+    "keywords": 0.6312056737588653,
+    "vectors": 0.6524822695035462,
+    "fusion": 0.723404255319149
+   }
+  }
+ },
+ "components": {
+  "n": 1600,
+  "frequent": {
+   "top1": 0.220625,
+   "top3": 0.429375
+  },
+  "keywords": {
+   "top1": 0.525,
+   "top3": 0.740625
+  },
+  "vectors": {
+   "top1": 0.549375,
+   "top3": 0.748125
+  },
+  "fusion": {
+   "top1": 0.570625,
+   "top3": 0.769375
+  }
+ },
+ "details": {
+  "HDFS": {
+   "resolved": [
+    {
+     "key": "HDFS-4081",
+     "group": "HDFS-2264",
+     "log": false,
+     "candidates": 1264,
+     "keywords": 3,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-4793",
+     "group": "HDFS-172",
+     "log": false,
+     "candidates": 1534,
+     "keywords": 5,
+     "vectors": 1,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-5142",
+     "group": "HDFS-4482",
+     "log": false,
+     "candidates": 1678,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-5225",
+     "group": "HDFS-5031",
+     "log": false,
+     "candidates": 1698,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-5368",
+     "group": "HDFS-5132",
+     "log": false,
+     "candidates": 1725,
+     "keywords": 3,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-5463",
+     "group": "HDFS-4305",
+     "log": false,
+     "candidates": 1751,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-5706",
+     "group": "HDFS-4261",
+     "log": false,
+     "candidates": 1823,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-5832",
+     "group": "HDFS-5132",
+     "log": false,
+     "candidates": 1864,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-6021",
+     "group": "HDFS-5988",
+     "log": false,
+     "candidates": 1958,
+     "keywords": 0,
+     "vectors": 7,
+     "fusion": 8
+    },
+    {
+     "key": "HDFS-6098",
+     "group": "HDFS-5705",
+     "log": true,
+     "candidates": 1986,
+     "keywords": 2,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-6148",
+     "group": "HDFS-5997",
+     "log": true,
+     "candidates": 2018,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-6179",
+     "group": "HDFS-5014",
+     "log": true,
+     "candidates": 2033,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-6458",
+     "group": "HDFS-6411",
+     "log": false,
+     "candidates": 2144,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-6494",
+     "group": "HDFS-6231",
+     "log": true,
+     "candidates": 2152,
+     "keywords": 9,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-6590",
+     "group": "HDFS-2882",
+     "log": true,
+     "candidates": 2191,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-6602",
+     "group": "HDFS-6424",
+     "log": false,
+     "candidates": 2195,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-6913",
+     "group": "HDFS-6905",
+     "log": false,
+     "candidates": 2382,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-7306",
+     "group": "HDFS-5579",
+     "log": false,
+     "candidates": 2524,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-7370",
+     "group": "HDFS-7361",
+     "log": true,
+     "candidates": 2543,
+     "keywords": 2,
+     "vectors": 0,
+     "fusion": 3
+    },
+    {
+     "key": "HDFS-7453",
+     "group": "HDFS-7208",
+     "log": true,
+     "candidates": 2576,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-7815",
+     "group": "HDFS-7503",
+     "log": false,
+     "candidates": 2708,
+     "keywords": 0,
+     "vectors": 5,
+     "fusion": 6
+    },
+    {
+     "key": "HDFS-8547",
+     "group": "HDFS-8072",
+     "log": false,
+     "candidates": 3007,
+     "keywords": 6,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-8715",
+     "group": "HDFS-7871",
+     "log": true,
+     "candidates": 3063,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-8992",
+     "group": "HDFS-6364",
+     "log": false,
+     "candidates": 3135,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 9
+    },
+    {
+     "key": "HDFS-8993",
+     "group": "HDFS-6364",
+     "log": false,
+     "candidates": 3135,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 9
+    },
+    {
+     "key": "HDFS-9052",
+     "group": "HDFS-6908",
+     "log": true,
+     "candidates": 3152,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-9143",
+     "group": "HDFS-6763",
+     "log": false,
+     "candidates": 3173,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 6
+    },
+    {
+     "key": "HDFS-9190",
+     "group": "HDFS-8850",
+     "log": true,
+     "candidates": 3188,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 6
+    },
+    {
+     "key": "HDFS-9194",
+     "group": "HDFS-6651",
+     "log": true,
+     "candidates": 3192,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-9287",
+     "group": "HDFS-7725",
+     "log": false,
+     "candidates": 3232,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-9310",
+     "group": "HDFS-9137",
+     "log": true,
+     "candidates": 3244,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-9334",
+     "group": "HDFS-6805",
+     "log": true,
+     "candidates": 3252,
+     "keywords": 5,
+     "vectors": 0,
+     "fusion": 6
+    },
+    {
+     "key": "HDFS-9432",
+     "group": "HDFS-8615",
+     "log": true,
+     "candidates": 3285,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 5
+    },
+    {
+     "key": "HDFS-9479",
+     "group": "HDFS-9294",
+     "log": true,
+     "candidates": 3318,
+     "keywords": 9,
+     "vectors": 3,
+     "fusion": 5
+    },
+    {
+     "key": "HDFS-9578",
+     "group": "HDFS-8633",
+     "log": false,
+     "candidates": 3355,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-9783",
+     "group": "HDFS-9661",
+     "log": false,
+     "candidates": 3418,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-10214",
+     "group": "HDFS-10214",
+     "log": false,
+     "candidates": 3494,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-10246",
+     "group": "HDFS-10246",
+     "log": false,
+     "candidates": 3508,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-10521",
+     "group": "HDFS-10521",
+     "log": false,
+     "candidates": 3613,
+     "keywords": 0,
+     "vectors": 7,
+     "fusion": 4
+    },
+    {
+     "key": "HDFS-10522",
+     "group": "HDFS-10521",
+     "log": false,
+     "candidates": 3613,
+     "keywords": 0,
+     "vectors": 10,
+     "fusion": 8
+    },
+    {
+     "key": "HDFS-10523",
+     "group": "HDFS-10521",
+     "log": false,
+     "candidates": 3613,
+     "keywords": 0,
+     "vectors": 10,
+     "fusion": 8
+    },
+    {
+     "key": "HDFS-10546",
+     "group": "HDFS-10353",
+     "log": false,
+     "candidates": 3621,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-10587",
+     "group": "HDFS-10587",
+     "log": false,
+     "candidates": 3633,
+     "keywords": 1,
+     "vectors": 6,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-10788",
+     "group": "HDFS-10788",
+     "log": true,
+     "candidates": 3701,
+     "keywords": 2,
+     "vectors": 0,
+     "fusion": 7
+    },
+    {
+     "key": "HDFS-10806",
+     "group": "HDFS-10806",
+     "log": true,
+     "candidates": 3705,
+     "keywords": 2,
+     "vectors": 0,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-10859",
+     "group": "HDFS-10716",
+     "log": false,
+     "candidates": 3727,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-10992",
+     "group": "HDFS-10763",
+     "log": true,
+     "candidates": 3765,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-11276",
+     "group": "HDFS-11276",
+     "log": false,
+     "candidates": 3868,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-11360",
+     "group": "HDFS-11360",
+     "log": false,
+     "candidates": 3891,
+     "keywords": 10,
+     "vectors": 0,
+     "fusion": 10
+    },
+    {
+     "key": "HDFS-11852",
+     "group": "HDFS-11486",
+     "log": true,
+     "candidates": 4007,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-12004",
+     "group": "HDFS-12004",
+     "log": false,
+     "candidates": 4053,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-12074",
+     "group": "HDFS-12043",
+     "log": false,
+     "candidates": 4068,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-12630",
+     "group": "HDFS-11445",
+     "log": true,
+     "candidates": 4201,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-12676",
+     "group": "HDFS-11445",
+     "log": true,
+     "candidates": 4212,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-13683",
+     "group": "HDFS-12857",
+     "log": true,
+     "candidates": 4454,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-13809",
+     "group": "HDFS-13721",
+     "log": false,
+     "candidates": 4490,
+     "keywords": 5,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-14503",
+     "group": "HDFS-14071",
+     "log": true,
+     "candidates": 4679,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 5
+    },
+    {
+     "key": "HDFS-14981",
+     "group": "HDFS-14981",
+     "log": false,
+     "candidates": 4904,
+     "keywords": 4,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-14985",
+     "group": "HDFS-14266",
+     "log": false,
+     "candidates": 4906,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-14987",
+     "group": "HDFS-14266",
+     "log": false,
+     "candidates": 4906,
+     "keywords": 2,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-15069",
+     "group": "HDFS-12703",
+     "log": false,
+     "candidates": 4939,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-15085",
+     "group": "HDFS-14373",
+     "log": true,
+     "candidates": 4946,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-15209",
+     "group": "HDFS-10240",
+     "log": false,
+     "candidates": 5002,
+     "keywords": 0,
+     "vectors": 4,
+     "fusion": 10
+    },
+    {
+     "key": "HDFS-15226",
+     "group": "HDFS-12614",
+     "log": true,
+     "candidates": 5014,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-15228",
+     "group": "HDFS-14423",
+     "log": false,
+     "candidates": 5015,
+     "keywords": 0,
+     "vectors": 7,
+     "fusion": 9
+    },
+    {
+     "key": "HDFS-15287",
+     "group": "HDFS-15036",
+     "log": false,
+     "candidates": 5042,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-15348",
+     "group": "HDFS-15323",
+     "log": true,
+     "candidates": 5067,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-15556",
+     "group": "HDFS-14042",
+     "log": true,
+     "candidates": 5127,
+     "keywords": 1,
+     "vectors": 3,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-16161",
+     "group": "HDFS-14706",
+     "log": true,
+     "candidates": 5284,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 4
+    }
+   ],
+   "opened": [
+    {
+     "key": "HDFS-48",
+     "group": "HDFS-2251",
+     "log": false,
+     "candidates": 150,
+     "keywords": 7,
+     "vectors": 1,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-449",
+     "group": "HDFS-440",
+     "log": false,
+     "candidates": 227,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-591",
+     "group": "HDFS-125",
+     "log": false,
+     "candidates": 271,
+     "keywords": 4,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-653",
+     "group": "HDFS-647",
+     "log": false,
+     "candidates": 302,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-769",
+     "group": "HDFS-756",
+     "log": true,
+     "candidates": 360,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 5
+    },
+    {
+     "key": "HDFS-777",
+     "group": "HDFS-172",
+     "log": true,
+     "candidates": 366,
+     "keywords": 0,
+     "vectors": 4,
+     "fusion": 9
+    },
+    {
+     "key": "HDFS-795",
+     "group": "HDFS-101",
+     "log": false,
+     "candidates": 199,
+     "keywords": 1,
+     "vectors": 3,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-1470",
+     "group": "HDFS-1470",
+     "log": true,
+     "candidates": 693,
+     "keywords": 5,
+     "vectors": 6,
+     "fusion": 5
+    },
+    {
+     "key": "HDFS-1535",
+     "group": "HDFS-1360",
+     "log": true,
+     "candidates": 728,
+     "keywords": 0,
+     "vectors": 5,
+     "fusion": 7
+    },
+    {
+     "key": "HDFS-1775",
+     "group": "HDFS-1775",
+     "log": false,
+     "candidates": 803,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-1904",
+     "group": "HDFS-1627",
+     "log": true,
+     "candidates": 852,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-1924",
+     "group": "HDFS-140",
+     "log": false,
+     "candidates": 864,
+     "keywords": 5,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-2270",
+     "group": "HDFS-2261",
+     "log": false,
+     "candidates": 989,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-2377",
+     "group": "HDFS-1943",
+     "log": false,
+     "candidates": 1052,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-2387",
+     "group": "HDFS-2386",
+     "log": false,
+     "candidates": 1060,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-2509",
+     "group": "HDFS-2065",
+     "log": true,
+     "candidates": 1118,
+     "keywords": 9,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-2557",
+     "group": "HDFS-13",
+     "log": true,
+     "candidates": 1139,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-2876",
+     "group": "HDFS-2276",
+     "log": false,
+     "candidates": 1233,
+     "keywords": 2,
+     "vectors": 5,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-3345",
+     "group": "HDFS-2264",
+     "log": false,
+     "candidates": 1409,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-3347",
+     "group": "HDFS-3026",
+     "log": true,
+     "candidates": 1410,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-3355",
+     "group": "HDFS-3350",
+     "log": false,
+     "candidates": 1415,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-3410",
+     "group": "HDFS-3194",
+     "log": false,
+     "candidates": 1442,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-3463",
+     "group": "HDFS-3266",
+     "log": false,
+     "candidates": 1472,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-3525",
+     "group": "HDFS-3524",
+     "log": false,
+     "candidates": 1505,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-3586",
+     "group": "HDFS-2932",
+     "log": false,
+     "candidates": 1538,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 6
+    },
+    {
+     "key": "HDFS-3648",
+     "group": "HDFS-3554",
+     "log": true,
+     "candidates": 1569,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-3785",
+     "group": "HDFS-3774",
+     "log": true,
+     "candidates": 1654,
+     "keywords": 10,
+     "vectors": 10,
+     "fusion": 10
+    },
+    {
+     "key": "HDFS-3786",
+     "group": "HDFS-3774",
+     "log": true,
+     "candidates": 1655,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-3787",
+     "group": "HDFS-3048",
+     "log": true,
+     "candidates": 1656,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-3806",
+     "group": "HDFS-3519",
+     "log": true,
+     "candidates": 1664,
+     "keywords": 6,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-3812",
+     "group": "HDFS-2434",
+     "log": true,
+     "candidates": 1668,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-3857",
+     "group": "HDFS-1490",
+     "log": false,
+     "candidates": 1696,
+     "keywords": 3,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-3858",
+     "group": "HDFS-3852",
+     "log": false,
+     "candidates": 1697,
+     "keywords": 2,
+     "vectors": 1,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-3965",
+     "group": "HDFS-3701",
+     "log": true,
+     "candidates": 1743,
+     "keywords": 0,
+     "vectors": 4,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-4081",
+     "group": "HDFS-2264",
+     "log": false,
+     "candidates": 1801,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-4136",
+     "group": "HDFS-4132",
+     "log": false,
+     "candidates": 1822,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-4283",
+     "group": "HDFS-4282",
+     "log": true,
+     "candidates": 1892,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-4437",
+     "group": "HDFS-4258",
+     "log": false,
+     "candidates": 1975,
+     "keywords": 4,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-4442",
+     "group": "HDFS-4201",
+     "log": true,
+     "candidates": 1977,
+     "keywords": 5,
+     "vectors": 7,
+     "fusion": 3
+    },
+    {
+     "key": "HDFS-4617",
+     "group": "HDFS-4298",
+     "log": false,
+     "candidates": 2070,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-4662",
+     "group": "HDFS-4653",
+     "log": false,
+     "candidates": 2098,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-4716",
+     "group": "HDFS-4705",
+     "log": false,
+     "candidates": 2126,
+     "keywords": 1,
+     "vectors": 7,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-4793",
+     "group": "HDFS-172",
+     "log": false,
+     "candidates": 2161,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-4811",
+     "group": "HDFS-3519",
+     "log": false,
+     "candidates": 2170,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-4851",
+     "group": "HDFS-3655",
+     "log": false,
+     "candidates": 2190,
+     "keywords": 1,
+     "vectors": 3,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-4855",
+     "group": "HDFS-4504",
+     "log": false,
+     "candidates": 2194,
+     "keywords": 1,
+     "vectors": 5,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-4941",
+     "group": "HDFS-4887",
+     "log": true,
+     "candidates": 2248,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-5090",
+     "group": "HDFS-4632",
+     "log": false,
+     "candidates": 2321,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-5142",
+     "group": "HDFS-4482",
+     "log": false,
+     "candidates": 2343,
+     "keywords": 1,
+     "vectors": 4,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-5181",
+     "group": "HDFS-5122",
+     "log": false,
+     "candidates": 2356,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-5221",
+     "group": "HDFS-5123",
+     "log": false,
+     "candidates": 2367,
+     "keywords": 4,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-5225",
+     "group": "HDFS-5031",
+     "log": false,
+     "candidates": 2369,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-5368",
+     "group": "HDFS-5132",
+     "log": false,
+     "candidates": 2430,
+     "keywords": 3,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-5463",
+     "group": "HDFS-4305",
+     "log": false,
+     "candidates": 2462,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-5529",
+     "group": "HDFS-2882",
+     "log": true,
+     "candidates": 2485,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 5
+    },
+    {
+     "key": "HDFS-5573",
+     "group": "HDFS-5555",
+     "log": true,
+     "candidates": 2502,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-5668",
+     "group": "HDFS-5666",
+     "log": true,
+     "candidates": 2524,
+     "keywords": 3,
+     "vectors": 1,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-5697",
+     "group": "HDFS-5671",
+     "log": true,
+     "candidates": 2541,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-5706",
+     "group": "HDFS-4261",
+     "log": false,
+     "candidates": 2547,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-5798",
+     "group": "HDFS-5798",
+     "log": false,
+     "candidates": 2586,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-5811",
+     "group": "HDFS-4718",
+     "log": false,
+     "candidates": 2595,
+     "keywords": 9,
+     "vectors": 2,
+     "fusion": 3
+    },
+    {
+     "key": "HDFS-5812",
+     "group": "HDFS-4718",
+     "log": false,
+     "candidates": 2596,
+     "keywords": 10,
+     "vectors": 3,
+     "fusion": 4
+    },
+    {
+     "key": "HDFS-5816",
+     "group": "HDFS-4718",
+     "log": false,
+     "candidates": 2600,
+     "keywords": 0,
+     "vectors": 4,
+     "fusion": 5
+    },
+    {
+     "key": "HDFS-5817",
+     "group": "HDFS-4718",
+     "log": false,
+     "candidates": 2601,
+     "keywords": 0,
+     "vectors": 5,
+     "fusion": 6
+    },
+    {
+     "key": "HDFS-5818",
+     "group": "HDFS-4718",
+     "log": false,
+     "candidates": 2602,
+     "keywords": 0,
+     "vectors": 6,
+     "fusion": 7
+    },
+    {
+     "key": "HDFS-5819",
+     "group": "HDFS-4718",
+     "log": false,
+     "candidates": 2603,
+     "keywords": 0,
+     "vectors": 7,
+     "fusion": 8
+    },
+    {
+     "key": "HDFS-5820",
+     "group": "HDFS-4718",
+     "log": false,
+     "candidates": 2604,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-5832",
+     "group": "HDFS-5132",
+     "log": false,
+     "candidates": 2611,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-5877",
+     "group": "HDFS-5876",
+     "log": false,
+     "candidates": 2633,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-5971",
+     "group": "HDFS-5965",
+     "log": false,
+     "candidates": 2672,
+     "keywords": 2,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-6021",
+     "group": "HDFS-5988",
+     "log": false,
+     "candidates": 2685,
+     "keywords": 0,
+     "vectors": 8,
+     "fusion": 9
+    },
+    {
+     "key": "HDFS-6098",
+     "group": "HDFS-5705",
+     "log": true,
+     "candidates": 2717,
+     "keywords": 3,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-6148",
+     "group": "HDFS-5997",
+     "log": true,
+     "candidates": 2749,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-6161",
+     "group": "HDFS-4909",
+     "log": false,
+     "candidates": 2756,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-6179",
+     "group": "HDFS-5014",
+     "log": true,
+     "candidates": 2763,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-6199",
+     "group": "HDFS-4934",
+     "log": true,
+     "candidates": 2776,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-6380",
+     "group": "HDFS-6250",
+     "log": true,
+     "candidates": 2860,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-6445",
+     "group": "HDFS-6411",
+     "log": false,
+     "candidates": 2891,
+     "keywords": 6,
+     "vectors": 10,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-6446",
+     "group": "HDFS-6411",
+     "log": false,
+     "candidates": 2892,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-6458",
+     "group": "HDFS-6411",
+     "log": false,
+     "candidates": 2898,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-6494",
+     "group": "HDFS-6231",
+     "log": true,
+     "candidates": 2911,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-6510",
+     "group": "HDFS-6312",
+     "log": false,
+     "candidates": 2920,
+     "keywords": 6,
+     "vectors": 2,
+     "fusion": 3
+    },
+    {
+     "key": "HDFS-6536",
+     "group": "HDFS-6222",
+     "log": true,
+     "candidates": 2934,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-6590",
+     "group": "HDFS-2882",
+     "log": true,
+     "candidates": 2966,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-6602",
+     "group": "HDFS-6424",
+     "log": false,
+     "candidates": 2974,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-6769",
+     "group": "HDFS-6768",
+     "log": true,
+     "candidates": 3048,
+     "keywords": 1,
+     "vectors": 4,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-6770",
+     "group": "HDFS-4427",
+     "log": false,
+     "candidates": 3049,
+     "keywords": 1,
+     "vectors": 3,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-6792",
+     "group": "HDFS-6517",
+     "log": false,
+     "candidates": 3059,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-6907",
+     "group": "HDFS-6905",
+     "log": false,
+     "candidates": 3104,
+     "keywords": 3,
+     "vectors": 5,
+     "fusion": 3
+    },
+    {
+     "key": "HDFS-6913",
+     "group": "HDFS-6905",
+     "log": false,
+     "candidates": 3107,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-7136",
+     "group": "HDFS-6534",
+     "log": false,
+     "candidates": 3184,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-7306",
+     "group": "HDFS-5579",
+     "log": false,
+     "candidates": 3259,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-7370",
+     "group": "HDFS-7361",
+     "log": true,
+     "candidates": 3281,
+     "keywords": 2,
+     "vectors": 0,
+     "fusion": 4
+    },
+    {
+     "key": "HDFS-7453",
+     "group": "HDFS-7208",
+     "log": true,
+     "candidates": 3313,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 3
+    },
+    {
+     "key": "HDFS-7625",
+     "group": "HDFS-7624",
+     "log": false,
+     "candidates": 3381,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-7626",
+     "group": "HDFS-7624",
+     "log": false,
+     "candidates": 3382,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-7627",
+     "group": "HDFS-7624",
+     "log": false,
+     "candidates": 3383,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-7628",
+     "group": "HDFS-7624",
+     "log": false,
+     "candidates": 3384,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-7629",
+     "group": "HDFS-7624",
+     "log": false,
+     "candidates": 3385,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-7754",
+     "group": "HDFS-7753",
+     "log": false,
+     "candidates": 3437,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-7815",
+     "group": "HDFS-7503",
+     "log": false,
+     "candidates": 3457,
+     "keywords": 0,
+     "vectors": 8,
+     "fusion": 10
+    },
+    {
+     "key": "HDFS-7965",
+     "group": "HDFS-7963",
+     "log": false,
+     "candidates": 3525,
+     "keywords": 2,
+     "vectors": 0,
+     "fusion": 7
+    },
+    {
+     "key": "HDFS-8045",
+     "group": "HDFS-5215",
+     "log": false,
+     "candidates": 3554,
+     "keywords": 4,
+     "vectors": 1,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-8075",
+     "group": "HDFS-5223",
+     "log": false,
+     "candidates": 3564,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-8221",
+     "group": "HDFS-8161",
+     "log": false,
+     "candidates": 3612,
+     "keywords": 4,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-8369",
+     "group": "HDFS-8362",
+     "log": false,
+     "candidates": 3662,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-8400",
+     "group": "HDFS-8371",
+     "log": false,
+     "candidates": 3668,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-8547",
+     "group": "HDFS-8072",
+     "log": false,
+     "candidates": 3725,
+     "keywords": 8,
+     "vectors": 1,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-8715",
+     "group": "HDFS-7871",
+     "log": true,
+     "candidates": 3797,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-8763",
+     "group": "HDFS-1172",
+     "log": false,
+     "candidates": 3808,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-8802",
+     "group": "HDFS-5656",
+     "log": false,
+     "candidates": 3824,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 10
+    },
+    {
+     "key": "HDFS-8812",
+     "group": "HDFS-8785",
+     "log": true,
+     "candidates": 3829,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-8851",
+     "group": "HDFS-8636",
+     "log": false,
+     "candidates": 3838,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-8992",
+     "group": "HDFS-6364",
+     "log": false,
+     "candidates": 3892,
+     "keywords": 0,
+     "vectors": 3,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-8993",
+     "group": "HDFS-6364",
+     "log": false,
+     "candidates": 3893,
+     "keywords": 0,
+     "vectors": 4,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-9052",
+     "group": "HDFS-6908",
+     "log": true,
+     "candidates": 3918,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-9143",
+     "group": "HDFS-6763",
+     "log": false,
+     "candidates": 3957,
+     "keywords": 3,
+     "vectors": 0,
+     "fusion": 9
+    },
+    {
+     "key": "HDFS-9190",
+     "group": "HDFS-8850",
+     "log": true,
+     "candidates": 3970,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 7
+    },
+    {
+     "key": "HDFS-9194",
+     "group": "HDFS-6651",
+     "log": true,
+     "candidates": 3973,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-9216",
+     "group": "HDFS-9215",
+     "log": false,
+     "candidates": 3986,
+     "keywords": 6,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-9287",
+     "group": "HDFS-7725",
+     "log": false,
+     "candidates": 4018,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-9310",
+     "group": "HDFS-9137",
+     "log": true,
+     "candidates": 4028,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-9324",
+     "group": "HDFS-9294",
+     "log": false,
+     "candidates": 4034,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-9334",
+     "group": "HDFS-6805",
+     "log": true,
+     "candidates": 4038,
+     "keywords": 6,
+     "vectors": 0,
+     "fusion": 7
+    },
+    {
+     "key": "HDFS-9338",
+     "group": "HDFS-9337",
+     "log": true,
+     "candidates": 4042,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-9370",
+     "group": "HDFS-8855",
+     "log": false,
+     "candidates": 4054,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-9404",
+     "group": "HDFS-9401",
+     "log": false,
+     "candidates": 4068,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-9432",
+     "group": "HDFS-8615",
+     "log": true,
+     "candidates": 4080,
+     "keywords": 0,
+     "vectors": 3,
+     "fusion": 7
+    },
+    {
+     "key": "HDFS-9479",
+     "group": "HDFS-9294",
+     "log": true,
+     "candidates": 4101,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-9495",
+     "group": "HDFS-9049",
+     "log": false,
+     "candidates": 4104,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-9512",
+     "group": "HDFS-9458",
+     "log": true,
+     "candidates": 4110,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-9578",
+     "group": "HDFS-8633",
+     "log": false,
+     "candidates": 4135,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-9602",
+     "group": "HDFS-9597",
+     "log": false,
+     "candidates": 4149,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-9652",
+     "group": "HDFS-9648",
+     "log": false,
+     "candidates": 4170,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-9684",
+     "group": "HDFS-9046",
+     "log": true,
+     "candidates": 4184,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 5
+    },
+    {
+     "key": "HDFS-9697",
+     "group": "HDFS-9406",
+     "log": true,
+     "candidates": 4191,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-9783",
+     "group": "HDFS-9661",
+     "log": false,
+     "candidates": 4227,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-9936",
+     "group": "HDFS-9935",
+     "log": false,
+     "candidates": 4282,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-9950",
+     "group": "HDFS-9599",
+     "log": true,
+     "candidates": 4287,
+     "keywords": 6,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-9955",
+     "group": "HDFS-7648",
+     "log": true,
+     "candidates": 4289,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-10213",
+     "group": "HDFS-10213",
+     "log": false,
+     "candidates": 4307,
+     "keywords": 4,
+     "vectors": 6,
+     "fusion": 3
+    },
+    {
+     "key": "HDFS-10214",
+     "group": "HDFS-10214",
+     "log": false,
+     "candidates": 4308,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-10246",
+     "group": "HDFS-10246",
+     "log": false,
+     "candidates": 4324,
+     "keywords": 0,
+     "vectors": 5,
+     "fusion": 3
+    },
+    {
+     "key": "HDFS-10315",
+     "group": "HDFS-10308",
+     "log": true,
+     "candidates": 4356,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-10418",
+     "group": "HDFS-10415",
+     "log": false,
+     "candidates": 4405,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-10521",
+     "group": "HDFS-10521",
+     "log": false,
+     "candidates": 4449,
+     "keywords": 0,
+     "vectors": 9,
+     "fusion": 4
+    },
+    {
+     "key": "HDFS-10522",
+     "group": "HDFS-10521",
+     "log": false,
+     "candidates": 4450,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-10523",
+     "group": "HDFS-10521",
+     "log": false,
+     "candidates": 4451,
+     "keywords": 2,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-10546",
+     "group": "HDFS-10353",
+     "log": false,
+     "candidates": 4459,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-10587",
+     "group": "HDFS-10587",
+     "log": false,
+     "candidates": 4474,
+     "keywords": 2,
+     "vectors": 7,
+     "fusion": 3
+    },
+    {
+     "key": "HDFS-10719",
+     "group": "HDFS-10719",
+     "log": true,
+     "candidates": 4529,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-10788",
+     "group": "HDFS-10788",
+     "log": true,
+     "candidates": 4566,
+     "keywords": 2,
+     "vectors": 0,
+     "fusion": 6
+    },
+    {
+     "key": "HDFS-10806",
+     "group": "HDFS-10806",
+     "log": true,
+     "candidates": 4571,
+     "keywords": 4,
+     "vectors": 0,
+     "fusion": 3
+    },
+    {
+     "key": "HDFS-10859",
+     "group": "HDFS-10716",
+     "log": false,
+     "candidates": 4597,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-10992",
+     "group": "HDFS-10763",
+     "log": true,
+     "candidates": 4641,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-11276",
+     "group": "HDFS-11276",
+     "log": false,
+     "candidates": 4752,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-11308",
+     "group": "HDFS-11308",
+     "log": false,
+     "candidates": 4764,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 4
+    },
+    {
+     "key": "HDFS-11360",
+     "group": "HDFS-11360",
+     "log": false,
+     "candidates": 4785,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-11439",
+     "group": "HDFS-11396",
+     "log": true,
+     "candidates": 4817,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-11797",
+     "group": "HDFS-11445",
+     "log": true,
+     "candidates": 4941,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-11852",
+     "group": "HDFS-11486",
+     "log": true,
+     "candidates": 4957,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-12004",
+     "group": "HDFS-12004",
+     "log": false,
+     "candidates": 5007,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 3
+    },
+    {
+     "key": "HDFS-12049",
+     "group": "HDFS-10477",
+     "log": false,
+     "candidates": 5021,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-12074",
+     "group": "HDFS-12043",
+     "log": false,
+     "candidates": 5031,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-12436",
+     "group": "HDFS-12378",
+     "log": true,
+     "candidates": 5147,
+     "keywords": 1,
+     "vectors": 5,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-12630",
+     "group": "HDFS-11445",
+     "log": true,
+     "candidates": 5203,
+     "keywords": 2,
+     "vectors": 0,
+     "fusion": 7
+    },
+    {
+     "key": "HDFS-12676",
+     "group": "HDFS-11445",
+     "log": true,
+     "candidates": 5216,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-12757",
+     "group": "HDFS-12754",
+     "log": true,
+     "candidates": 5247,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-12816",
+     "group": "HDFS-12347",
+     "log": true,
+     "candidates": 5262,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-12821",
+     "group": "HDFS-12528",
+     "log": true,
+     "candidates": 5264,
+     "keywords": 2,
+     "vectors": 0,
+     "fusion": 6
+    },
+    {
+     "key": "HDFS-12834",
+     "group": "HDFS-11751",
+     "log": true,
+     "candidates": 5271,
+     "keywords": 7,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-12924",
+     "group": "HDFS-12881",
+     "log": false,
+     "candidates": 5307,
+     "keywords": 1,
+     "vectors": 6,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-12956",
+     "group": "HDFS-12938",
+     "log": true,
+     "candidates": 5322,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-13266",
+     "group": "HDFS-11043",
+     "log": false,
+     "candidates": 5420,
+     "keywords": 2,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-13267",
+     "group": "HDFS-11043",
+     "log": false,
+     "candidates": 5421,
+     "keywords": 3,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-13657",
+     "group": "HDFS-12245",
+     "log": false,
+     "candidates": 5535,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-13683",
+     "group": "HDFS-12857",
+     "log": true,
+     "candidates": 5554,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-13809",
+     "group": "HDFS-13721",
+     "log": false,
+     "candidates": 5601,
+     "keywords": 6,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-14072",
+     "group": "HDFS-14071",
+     "log": false,
+     "candidates": 5711,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-14073",
+     "group": "HDFS-14071",
+     "log": false,
+     "candidates": 5712,
+     "keywords": 2,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HDFS-14379",
+     "group": "HDFS-14323",
+     "log": false,
+     "candidates": 5813,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-14503",
+     "group": "HDFS-14071",
+     "log": true,
+     "candidates": 5861,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 4
+    },
+    {
+     "key": "HDFS-14551",
+     "group": "HDFS-14396",
+     "log": true,
+     "candidates": 5891,
+     "keywords": 0,
+     "vectors": 7,
+     "fusion": 7
+    },
+    {
+     "key": "HDFS-14605",
+     "group": "HDFS-12484",
+     "log": true,
+     "candidates": 5917,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-14867",
+     "group": "HDFS-14739",
+     "log": false,
+     "candidates": 6027,
+     "keywords": 3,
+     "vectors": 2,
+     "fusion": 3
+    },
+    {
+     "key": "HDFS-14981",
+     "group": "HDFS-14981",
+     "log": false,
+     "candidates": 6087,
+     "keywords": 5,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-14985",
+     "group": "HDFS-14266",
+     "log": false,
+     "candidates": 6088,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-14987",
+     "group": "HDFS-14266",
+     "log": false,
+     "candidates": 6090,
+     "keywords": 3,
+     "vectors": 2,
+     "fusion": 3
+    },
+    {
+     "key": "HDFS-15058",
+     "group": "HDFS-15038",
+     "log": false,
+     "candidates": 6115,
+     "keywords": 6,
+     "vectors": 0,
+     "fusion": 9
+    },
+    {
+     "key": "HDFS-15069",
+     "group": "HDFS-12703",
+     "log": false,
+     "candidates": 6119,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-15085",
+     "group": "HDFS-14373",
+     "log": true,
+     "candidates": 6126,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-15181",
+     "group": "HDFS-15052",
+     "log": true,
+     "candidates": 6173,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-15209",
+     "group": "HDFS-10240",
+     "log": false,
+     "candidates": 6191,
+     "keywords": 0,
+     "vectors": 7,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-15226",
+     "group": "HDFS-12614",
+     "log": true,
+     "candidates": 6205,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-15228",
+     "group": "HDFS-14423",
+     "log": false,
+     "candidates": 6207,
+     "keywords": 0,
+     "vectors": 8,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-15287",
+     "group": "HDFS-15036",
+     "log": false,
+     "candidates": 6237,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-15348",
+     "group": "HDFS-15323",
+     "log": true,
+     "candidates": 6269,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-15391",
+     "group": "HDFS-15175",
+     "log": false,
+     "candidates": 6287,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HDFS-15556",
+     "group": "HDFS-14042",
+     "log": true,
+     "candidates": 6351,
+     "keywords": 1,
+     "vectors": 5,
+     "fusion": 1
+    },
+    {
+     "key": "HDFS-16161",
+     "group": "HDFS-14706",
+     "log": true,
+     "candidates": 6557,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 6
+    },
+    {
+     "key": "HDFS-17571",
+     "group": "HDFS-17566",
+     "log": true,
+     "candidates": 7057,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    }
+   ]
+  },
+  "KAFKA": {
+   "resolved": [
+    {
+     "key": "KAFKA-148",
+     "group": "KAFKA-126",
+     "log": true,
+     "candidates": 45,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-2868",
+     "group": "KAFKA-2138",
+     "log": false,
+     "candidates": 1296,
+     "keywords": 4,
+     "vectors": 0,
+     "fusion": 5
+    },
+    {
+     "key": "KAFKA-3041",
+     "group": "KAFKA-2880",
+     "log": true,
+     "candidates": 1350,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-3120",
+     "group": "KAFKA-2877",
+     "log": false,
+     "candidates": 1372,
+     "keywords": 0,
+     "vectors": 7,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-3572",
+     "group": "KAFKA-1866",
+     "log": false,
+     "candidates": 1532,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 2
+    },
+    {
+     "key": "KAFKA-3593",
+     "group": "KAFKA-3547",
+     "log": true,
+     "candidates": 1542,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-3839",
+     "group": "KAFKA-3817",
+     "log": false,
+     "candidates": 1648,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-3990",
+     "group": "KAFKA-2512",
+     "log": true,
+     "candidates": 1695,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-4101",
+     "group": "KAFKA-3341",
+     "log": true,
+     "candidates": 1745,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-4562",
+     "group": "KAFKA-3994",
+     "log": true,
+     "candidates": 1949,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-4582",
+     "group": "KAFKA-4509",
+     "log": true,
+     "candidates": 1963,
+     "keywords": 4,
+     "vectors": 9,
+     "fusion": 4
+    },
+    {
+     "key": "KAFKA-4807",
+     "group": "KAFKA-3959",
+     "log": false,
+     "candidates": 2057,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-4845",
+     "group": "KAFKA-4547",
+     "log": false,
+     "candidates": 2071,
+     "keywords": 4,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "KAFKA-4876",
+     "group": "KAFKA-4851",
+     "log": false,
+     "candidates": 2077,
+     "keywords": 3,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-6132",
+     "group": "KAFKA-6042",
+     "log": true,
+     "candidates": 2627,
+     "keywords": 0,
+     "vectors": 4,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-6457",
+     "group": "KAFKA-6260",
+     "log": true,
+     "candidates": 2790,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 2
+    },
+    {
+     "key": "KAFKA-6466",
+     "group": "KAFKA-6252",
+     "log": true,
+     "candidates": 2797,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-6541",
+     "group": "KAFKA-6366",
+     "log": true,
+     "candidates": 2835,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-6565",
+     "group": "KAFKA-4399",
+     "log": true,
+     "candidates": 2852,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-6665",
+     "group": "KAFKA-1429",
+     "log": true,
+     "candidates": 2904,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-7130",
+     "group": "KAFKA-6292",
+     "log": true,
+     "candidates": 3151,
+     "keywords": 1,
+     "vectors": 3,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-7512",
+     "group": "KAFKA-7476",
+     "log": true,
+     "candidates": 3319,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-7565",
+     "group": "KAFKA-7280",
+     "log": true,
+     "candidates": 3336,
+     "keywords": 2,
+     "vectors": 0,
+     "fusion": 10
+    },
+    {
+     "key": "KAFKA-7876",
+     "group": "KAFKA-7697",
+     "log": true,
+     "candidates": 3423,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-7882",
+     "group": "KAFKA-7250",
+     "log": false,
+     "candidates": 3425,
+     "keywords": 8,
+     "vectors": 0,
+     "fusion": 9
+    },
+    {
+     "key": "KAFKA-8117",
+     "group": "KAFKA-8114",
+     "log": true,
+     "candidates": 3501,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-8182",
+     "group": "KAFKA-7974",
+     "log": true,
+     "candidates": 3518,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-8573",
+     "group": "KAFKA-19059",
+     "log": true,
+     "candidates": 3637,
+     "keywords": 3,
+     "vectors": 0,
+     "fusion": 5
+    },
+    {
+     "key": "KAFKA-8914",
+     "group": "KAFKA-8715",
+     "log": true,
+     "candidates": 3729,
+     "keywords": 0,
+     "vectors": 6,
+     "fusion": 9
+    },
+    {
+     "key": "KAFKA-9092",
+     "group": "KAFKA-6739",
+     "log": true,
+     "candidates": 3793,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-9264",
+     "group": "KAFKA-8677",
+     "log": true,
+     "candidates": 3837,
+     "keywords": 4,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-9935",
+     "group": "KAFKA-10105",
+     "log": false,
+     "candidates": 4090,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-10045",
+     "group": "KAFKA-10045",
+     "log": false,
+     "candidates": 4173,
+     "keywords": 8,
+     "vectors": 5,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-10105",
+     "group": "KAFKA-10105",
+     "log": false,
+     "candidates": 4199,
+     "keywords": 2,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-10172",
+     "group": "KAFKA-10172",
+     "log": false,
+     "candidates": 4234,
+     "keywords": 6,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-10530",
+     "group": "KAFKA-10530",
+     "log": false,
+     "candidates": 4340,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-10568",
+     "group": "KAFKA-10387",
+     "log": true,
+     "candidates": 4348,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 3
+    },
+    {
+     "key": "KAFKA-10772",
+     "group": "KAFKA-10772",
+     "log": true,
+     "candidates": 4435,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-12448",
+     "group": "KAFKA-12190",
+     "log": false,
+     "candidates": 4542,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-12643",
+     "group": "KAFKA-12323",
+     "log": false,
+     "candidates": 4596,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 5
+    },
+    {
+     "key": "KAFKA-12652",
+     "group": "KAFKA-10387",
+     "log": true,
+     "candidates": 4597,
+     "keywords": 1,
+     "vectors": 7,
+     "fusion": 2
+    },
+    {
+     "key": "KAFKA-13253",
+     "group": "KAFKA-13253",
+     "log": true,
+     "candidates": 4763,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-13729",
+     "group": "KAFKA-13616",
+     "log": false,
+     "candidates": 4899,
+     "keywords": 0,
+     "vectors": 6,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-14548",
+     "group": "KAFKA-13405",
+     "log": false,
+     "candidates": 5177,
+     "keywords": 0,
+     "vectors": 3,
+     "fusion": 5
+    },
+    {
+     "key": "KAFKA-14553",
+     "group": "KAFKA-14303",
+     "log": false,
+     "candidates": 5178,
+     "keywords": 3,
+     "vectors": 0,
+     "fusion": 8
+    },
+    {
+     "key": "KAFKA-16170",
+     "group": "KAFKA-16144",
+     "log": false,
+     "candidates": 5526,
+     "keywords": 4,
+     "vectors": 4,
+     "fusion": 2
+    },
+    {
+     "key": "KAFKA-16423",
+     "group": "KAFKA-16392",
+     "log": false,
+     "candidates": 5619,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-17008",
+     "group": "KAFKA-16347",
+     "log": false,
+     "candidates": 5770,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 4
+    },
+    {
+     "key": "KAFKA-17307",
+     "group": "KAFKA-17121",
+     "log": false,
+     "candidates": 5845,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-17891",
+     "group": "KAFKA-17227",
+     "log": false,
+     "candidates": 5981,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 2
+    },
+    {
+     "key": "KAFKA-18689",
+     "group": "KAFKA-17954",
+     "log": true,
+     "candidates": 6173,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-19538",
+     "group": "KAFKA-19520",
+     "log": true,
+     "candidates": 6346,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-20935",
+     "group": "KAFKA-20842",
+     "log": false,
+     "candidates": 6750,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-20957",
+     "group": "KAFKA-20791",
+     "log": false,
+     "candidates": 6756,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-21079",
+     "group": "KAFKA-20721",
+     "log": false,
+     "candidates": 6789,
+     "keywords": 10,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-21080",
+     "group": "KAFKA-19960",
+     "log": false,
+     "candidates": 6789,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    }
+   ],
+   "opened": [
+    {
+     "key": "KAFKA-148",
+     "group": "KAFKA-126",
+     "log": true,
+     "candidates": 65,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-427",
+     "group": "KAFKA-421",
+     "log": false,
+     "candidates": 184,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-704",
+     "group": "KAFKA-697",
+     "log": true,
+     "candidates": 368,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-715",
+     "group": "KAFKA-708",
+     "log": true,
+     "candidates": 378,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-910",
+     "group": "KAFKA-902",
+     "log": false,
+     "candidates": 510,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-1039",
+     "group": "KAFKA-1037",
+     "log": false,
+     "candidates": 610,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-1065",
+     "group": "KAFKA-1008",
+     "log": true,
+     "candidates": 625,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-1082",
+     "group": "KAFKA-1082",
+     "log": true,
+     "candidates": 640,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-1183",
+     "group": "KAFKA-1067",
+     "log": false,
+     "candidates": 714,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-1388",
+     "group": "KAFKA-1362",
+     "log": false,
+     "candidates": 819,
+     "keywords": 3,
+     "vectors": 4,
+     "fusion": 3
+    },
+    {
+     "key": "KAFKA-1422",
+     "group": "KAFKA-1383",
+     "log": true,
+     "candidates": 843,
+     "keywords": 5,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-1557",
+     "group": "KAFKA-1367",
+     "log": false,
+     "candidates": 925,
+     "keywords": 0,
+     "vectors": 8,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-1592",
+     "group": "KAFKA-1591",
+     "log": false,
+     "candidates": 948,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-2124",
+     "group": "KAFKA-1714",
+     "log": false,
+     "candidates": 1253,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-2135",
+     "group": "KAFKA-1788",
+     "log": false,
+     "candidates": 1261,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-2165",
+     "group": "KAFKA-2143",
+     "log": false,
+     "candidates": 1280,
+     "keywords": 2,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-2184",
+     "group": "KAFKA-1909",
+     "log": true,
+     "candidates": 1293,
+     "keywords": 2,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-2242",
+     "group": "KAFKA-2161",
+     "log": false,
+     "candidates": 1327,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-2296",
+     "group": "KAFKA-2231",
+     "log": true,
+     "candidates": 1361,
+     "keywords": 0,
+     "vectors": 4,
+     "fusion": 10
+    },
+    {
+     "key": "KAFKA-2362",
+     "group": "KAFKA-1828",
+     "log": false,
+     "candidates": 1404,
+     "keywords": 7,
+     "vectors": 0,
+     "fusion": 10
+    },
+    {
+     "key": "KAFKA-2523",
+     "group": "KAFKA-2512",
+     "log": false,
+     "candidates": 1471,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-2563",
+     "group": "KAFKA-2548",
+     "log": true,
+     "candidates": 1498,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-2646",
+     "group": "KAFKA-2536",
+     "log": false,
+     "candidates": 1537,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-2739",
+     "group": "KAFKA-2736",
+     "log": false,
+     "candidates": 1585,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-2780",
+     "group": "KAFKA-1508",
+     "log": false,
+     "candidates": 1612,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-2868",
+     "group": "KAFKA-2138",
+     "log": false,
+     "candidates": 1667,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-3041",
+     "group": "KAFKA-2880",
+     "log": true,
+     "candidates": 1755,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-3120",
+     "group": "KAFKA-2877",
+     "log": false,
+     "candidates": 1797,
+     "keywords": 0,
+     "vectors": 9,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-3350",
+     "group": "KAFKA-3334",
+     "log": false,
+     "candidates": 1909,
+     "keywords": 10,
+     "vectors": 5,
+     "fusion": 3
+    },
+    {
+     "key": "KAFKA-3423",
+     "group": "KAFKA-2944",
+     "log": true,
+     "candidates": 1944,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-3572",
+     "group": "KAFKA-1866",
+     "log": false,
+     "candidates": 2014,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 2
+    },
+    {
+     "key": "KAFKA-3577",
+     "group": "KAFKA-3042",
+     "log": true,
+     "candidates": 2016,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-3593",
+     "group": "KAFKA-3547",
+     "log": true,
+     "candidates": 2023,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-3759",
+     "group": "KAFKA-3054",
+     "log": true,
+     "candidates": 2104,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-3766",
+     "group": "KAFKA-3590",
+     "log": false,
+     "candidates": 2107,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-3804",
+     "group": "KAFKA-3803",
+     "log": false,
+     "candidates": 2131,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-3839",
+     "group": "KAFKA-3817",
+     "log": false,
+     "candidates": 2149,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-3879",
+     "group": "KAFKA-3822",
+     "log": true,
+     "candidates": 2168,
+     "keywords": 0,
+     "vectors": 6,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-3885",
+     "group": "KAFKA-1843",
+     "log": true,
+     "candidates": 2170,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 5
+    },
+    {
+     "key": "KAFKA-3897",
+     "group": "KAFKA-3854",
+     "log": false,
+     "candidates": 2177,
+     "keywords": 7,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-3990",
+     "group": "KAFKA-2512",
+     "log": true,
+     "candidates": 2240,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-3993",
+     "group": "KAFKA-3129",
+     "log": false,
+     "candidates": 2242,
+     "keywords": 2,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-4074",
+     "group": "KAFKA-3175",
+     "log": false,
+     "candidates": 2284,
+     "keywords": 0,
+     "vectors": 3,
+     "fusion": 5
+    },
+    {
+     "key": "KAFKA-4101",
+     "group": "KAFKA-3341",
+     "log": true,
+     "candidates": 2304,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-4127",
+     "group": "KAFKA-3968",
+     "log": false,
+     "candidates": 2319,
+     "keywords": 2,
+     "vectors": 5,
+     "fusion": 2
+    },
+    {
+     "key": "KAFKA-4207",
+     "group": "KAFKA-1342",
+     "log": false,
+     "candidates": 2363,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 5
+    },
+    {
+     "key": "KAFKA-4277",
+     "group": "KAFKA-4277",
+     "log": true,
+     "candidates": 2404,
+     "keywords": 0,
+     "vectors": 10,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-4285",
+     "group": "KAFKA-3808",
+     "log": true,
+     "candidates": 2411,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-4348",
+     "group": "KAFKA-3135",
+     "log": false,
+     "candidates": 2450,
+     "keywords": 4,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-4389",
+     "group": "KAFKA-4297",
+     "log": false,
+     "candidates": 2480,
+     "keywords": 0,
+     "vectors": 4,
+     "fusion": 9
+    },
+    {
+     "key": "KAFKA-4419",
+     "group": "KAFKA-3355",
+     "log": true,
+     "candidates": 2499,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-4446",
+     "group": "KAFKA-3959",
+     "log": true,
+     "candidates": 2512,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 4
+    },
+    {
+     "key": "KAFKA-4456",
+     "group": "KAFKA-2000",
+     "log": false,
+     "candidates": 2519,
+     "keywords": 0,
+     "vectors": 4,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-4478",
+     "group": "KAFKA-3994",
+     "log": true,
+     "candidates": 2535,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-4482",
+     "group": "KAFKA-4476",
+     "log": true,
+     "candidates": 2538,
+     "keywords": 8,
+     "vectors": 0,
+     "fusion": 9
+    },
+    {
+     "key": "KAFKA-4530",
+     "group": "KAFKA-4297",
+     "log": false,
+     "candidates": 2568,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-4562",
+     "group": "KAFKA-3994",
+     "log": true,
+     "candidates": 2590,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-4582",
+     "group": "KAFKA-4509",
+     "log": true,
+     "candidates": 2601,
+     "keywords": 4,
+     "vectors": 10,
+     "fusion": 4
+    },
+    {
+     "key": "KAFKA-4737",
+     "group": "KAFKA-4564",
+     "log": false,
+     "candidates": 2677,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-4807",
+     "group": "KAFKA-3959",
+     "log": false,
+     "candidates": 2725,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-4845",
+     "group": "KAFKA-4547",
+     "log": false,
+     "candidates": 2748,
+     "keywords": 4,
+     "vectors": 5,
+     "fusion": 3
+    },
+    {
+     "key": "KAFKA-4867",
+     "group": "KAFKA-4864",
+     "log": false,
+     "candidates": 2767,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "KAFKA-4871",
+     "group": "KAFKA-4041",
+     "log": false,
+     "candidates": 2769,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 5
+    },
+    {
+     "key": "KAFKA-4876",
+     "group": "KAFKA-4851",
+     "log": false,
+     "candidates": 2772,
+     "keywords": 5,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-4949",
+     "group": "KAFKA-19059",
+     "log": true,
+     "candidates": 2822,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-4978",
+     "group": "KAFKA-2238",
+     "log": false,
+     "candidates": 2840,
+     "keywords": 9,
+     "vectors": 2,
+     "fusion": 3
+    },
+    {
+     "key": "KAFKA-5149",
+     "group": "KAFKA-2526",
+     "log": false,
+     "candidates": 2930,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-5401",
+     "group": "KAFKA-3702",
+     "log": true,
+     "candidates": 3043,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-5582",
+     "group": "KAFKA-5431",
+     "log": false,
+     "candidates": 3146,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-5751",
+     "group": "KAFKA-5747",
+     "log": true,
+     "candidates": 3238,
+     "keywords": 6,
+     "vectors": 4,
+     "fusion": 3
+    },
+    {
+     "key": "KAFKA-5971",
+     "group": "KAFKA-4277",
+     "log": true,
+     "candidates": 3344,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 2
+    },
+    {
+     "key": "KAFKA-6019",
+     "group": "KAFKA-6017",
+     "log": false,
+     "candidates": 3378,
+     "keywords": 8,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "KAFKA-6076",
+     "group": "KAFKA-6052",
+     "log": true,
+     "candidates": 3406,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 4
+    },
+    {
+     "key": "KAFKA-6132",
+     "group": "KAFKA-6042",
+     "log": true,
+     "candidates": 3445,
+     "keywords": 0,
+     "vectors": 4,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-6153",
+     "group": "KAFKA-6052",
+     "log": true,
+     "candidates": 3456,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-6171",
+     "group": "KAFKA-6110",
+     "log": true,
+     "candidates": 3469,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-6186",
+     "group": "KAFKA-6162",
+     "log": true,
+     "candidates": 3478,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-6196",
+     "group": "KAFKA-6052",
+     "log": false,
+     "candidates": 3484,
+     "keywords": 2,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-6239",
+     "group": "KAFKA-6236",
+     "log": false,
+     "candidates": 3513,
+     "keywords": 3,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-6279",
+     "group": "KAFKA-6252",
+     "log": false,
+     "candidates": 3536,
+     "keywords": 0,
+     "vectors": 3,
+     "fusion": 4
+    },
+    {
+     "key": "KAFKA-6402",
+     "group": "KAFKA-6256",
+     "log": false,
+     "candidates": 3619,
+     "keywords": 1,
+     "vectors": 5,
+     "fusion": 2
+    },
+    {
+     "key": "KAFKA-6457",
+     "group": "KAFKA-6260",
+     "log": true,
+     "candidates": 3651,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 3
+    },
+    {
+     "key": "KAFKA-6466",
+     "group": "KAFKA-6252",
+     "log": true,
+     "candidates": 3656,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-6541",
+     "group": "KAFKA-6366",
+     "log": true,
+     "candidates": 3701,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-6565",
+     "group": "KAFKA-4399",
+     "log": true,
+     "candidates": 3711,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-6610",
+     "group": "KAFKA-1923",
+     "log": true,
+     "candidates": 3742,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 4
+    },
+    {
+     "key": "KAFKA-6665",
+     "group": "KAFKA-1429",
+     "log": true,
+     "candidates": 3770,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-6783",
+     "group": "KAFKA-5697",
+     "log": false,
+     "candidates": 3829,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-7099",
+     "group": "KAFKA-6415",
+     "log": true,
+     "candidates": 3988,
+     "keywords": 4,
+     "vectors": 0,
+     "fusion": 10
+    },
+    {
+     "key": "KAFKA-7130",
+     "group": "KAFKA-6292",
+     "log": true,
+     "candidates": 4005,
+     "keywords": 1,
+     "vectors": 4,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-7156",
+     "group": "KAFKA-4893",
+     "log": true,
+     "candidates": 4020,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-7170",
+     "group": "KAFKA-7044",
+     "log": true,
+     "candidates": 4030,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-7425",
+     "group": "KAFKA-7216",
+     "log": true,
+     "candidates": 4145,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-7512",
+     "group": "KAFKA-7476",
+     "log": true,
+     "candidates": 4187,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-7565",
+     "group": "KAFKA-7280",
+     "log": true,
+     "candidates": 4213,
+     "keywords": 2,
+     "vectors": 0,
+     "fusion": 9
+    },
+    {
+     "key": "KAFKA-7668",
+     "group": "KAFKA-7491",
+     "log": false,
+     "candidates": 4255,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-7876",
+     "group": "KAFKA-7697",
+     "log": true,
+     "candidates": 4349,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-7882",
+     "group": "KAFKA-7250",
+     "log": false,
+     "candidates": 4353,
+     "keywords": 10,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-7887",
+     "group": "KAFKA-7763",
+     "log": true,
+     "candidates": 4357,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 6
+    },
+    {
+     "key": "KAFKA-8117",
+     "group": "KAFKA-8114",
+     "log": true,
+     "candidates": 4514,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-8123",
+     "group": "KAFKA-7989",
+     "log": true,
+     "candidates": 4519,
+     "keywords": 2,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-8152",
+     "group": "KAFKA-3143",
+     "log": false,
+     "candidates": 4540,
+     "keywords": 2,
+     "vectors": 0,
+     "fusion": 7
+    },
+    {
+     "key": "KAFKA-8182",
+     "group": "KAFKA-7974",
+     "log": true,
+     "candidates": 4555,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-8573",
+     "group": "KAFKA-19059",
+     "log": true,
+     "candidates": 4766,
+     "keywords": 3,
+     "vectors": 3,
+     "fusion": 6
+    },
+    {
+     "key": "KAFKA-8679",
+     "group": "KAFKA-8670",
+     "log": true,
+     "candidates": 4814,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-8695",
+     "group": "KAFKA-4680",
+     "log": true,
+     "candidates": 4826,
+     "keywords": 5,
+     "vectors": 7,
+     "fusion": 3
+    },
+    {
+     "key": "KAFKA-8800",
+     "group": "KAFKA-8677",
+     "log": true,
+     "candidates": 4889,
+     "keywords": 8,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-8858",
+     "group": "KAFKA-8803",
+     "log": true,
+     "candidates": 4919,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 2
+    },
+    {
+     "key": "KAFKA-8914",
+     "group": "KAFKA-8715",
+     "log": true,
+     "candidates": 4943,
+     "keywords": 0,
+     "vectors": 8,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-9045",
+     "group": "KAFKA-8677",
+     "log": true,
+     "candidates": 5001,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-9092",
+     "group": "KAFKA-6739",
+     "log": true,
+     "candidates": 5028,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-9264",
+     "group": "KAFKA-8677",
+     "log": true,
+     "candidates": 5127,
+     "keywords": 3,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-9805",
+     "group": "KAFKA-13253",
+     "log": false,
+     "candidates": 5407,
+     "keywords": 0,
+     "vectors": 10,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-9824",
+     "group": "KAFKA-9543",
+     "log": false,
+     "candidates": 5420,
+     "keywords": 0,
+     "vectors": 7,
+     "fusion": 2
+    },
+    {
+     "key": "KAFKA-9935",
+     "group": "KAFKA-10105",
+     "log": false,
+     "candidates": 5489,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-10045",
+     "group": "KAFKA-10045",
+     "log": false,
+     "candidates": 5553,
+     "keywords": 0,
+     "vectors": 5,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-10105",
+     "group": "KAFKA-10105",
+     "log": false,
+     "candidates": 5582,
+     "keywords": 2,
+     "vectors": 3,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-10172",
+     "group": "KAFKA-10172",
+     "log": false,
+     "candidates": 5621,
+     "keywords": 9,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-10252",
+     "group": "KAFKA-10179",
+     "log": true,
+     "candidates": 5669,
+     "keywords": 3,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-10334",
+     "group": "KAFKA-10334",
+     "log": false,
+     "candidates": 5711,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 2
+    },
+    {
+     "key": "KAFKA-10530",
+     "group": "KAFKA-10530",
+     "log": false,
+     "candidates": 5795,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-10568",
+     "group": "KAFKA-10387",
+     "log": true,
+     "candidates": 5803,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 4
+    },
+    {
+     "key": "KAFKA-10772",
+     "group": "KAFKA-10772",
+     "log": true,
+     "candidates": 5880,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-10857",
+     "group": "KAFKA-10857",
+     "log": false,
+     "candidates": 5906,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-12150",
+     "group": "KAFKA-10857",
+     "log": false,
+     "candidates": 5930,
+     "keywords": 3,
+     "vectors": 0,
+     "fusion": 7
+    },
+    {
+     "key": "KAFKA-12182",
+     "group": "KAFKA-12182",
+     "log": true,
+     "candidates": 5944,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-12448",
+     "group": "KAFKA-12190",
+     "log": false,
+     "candidates": 6029,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-12643",
+     "group": "KAFKA-12323",
+     "log": false,
+     "candidates": 6098,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 6
+    },
+    {
+     "key": "KAFKA-12652",
+     "group": "KAFKA-10387",
+     "log": true,
+     "candidates": 6101,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-12857",
+     "group": "KAFKA-12487",
+     "log": false,
+     "candidates": 6191,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-12893",
+     "group": "KAFKA-10857",
+     "log": false,
+     "candidates": 6208,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 5
+    },
+    {
+     "key": "KAFKA-13253",
+     "group": "KAFKA-13253",
+     "log": true,
+     "candidates": 6377,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-13303",
+     "group": "KAFKA-13303",
+     "log": false,
+     "candidates": 6402,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-13313",
+     "group": "KAFKA-12502",
+     "log": false,
+     "candidates": 6410,
+     "keywords": 2,
+     "vectors": 0,
+     "fusion": 4
+    },
+    {
+     "key": "KAFKA-13486",
+     "group": "KAFKA-10323",
+     "log": true,
+     "candidates": 6512,
+     "keywords": 3,
+     "vectors": 3,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-13540",
+     "group": "KAFKA-10888",
+     "log": false,
+     "candidates": 6534,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-13616",
+     "group": "KAFKA-13616",
+     "log": false,
+     "candidates": 6569,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-13729",
+     "group": "KAFKA-13616",
+     "log": false,
+     "candidates": 6629,
+     "keywords": 0,
+     "vectors": 8,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-13808",
+     "group": "KAFKA-10857",
+     "log": true,
+     "candidates": 6680,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-13909",
+     "group": "KAFKA-13649",
+     "log": true,
+     "candidates": 6725,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-13937",
+     "group": "KAFKA-13649",
+     "log": true,
+     "candidates": 6734,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-13981",
+     "group": "KAFKA-13850",
+     "log": false,
+     "candidates": 6762,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-14321",
+     "group": "KAFKA-10760",
+     "log": false,
+     "candidates": 6939,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-14548",
+     "group": "KAFKA-13405",
+     "log": false,
+     "candidates": 7009,
+     "keywords": 0,
+     "vectors": 4,
+     "fusion": 6
+    },
+    {
+     "key": "KAFKA-14553",
+     "group": "KAFKA-14303",
+     "log": false,
+     "candidates": 7010,
+     "keywords": 4,
+     "vectors": 0,
+     "fusion": 8
+    },
+    {
+     "key": "KAFKA-14689",
+     "group": "KAFKA-14273",
+     "log": true,
+     "candidates": 7059,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-14698",
+     "group": "KAFKA-14697",
+     "log": true,
+     "candidates": 7065,
+     "keywords": 2,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "KAFKA-14716",
+     "group": "KAFKA-12694",
+     "log": false,
+     "candidates": 7072,
+     "keywords": 3,
+     "vectors": 1,
+     "fusion": 2
+    },
+    {
+     "key": "KAFKA-15252",
+     "group": "KAFKA-15090",
+     "log": false,
+     "candidates": 7266,
+     "keywords": 0,
+     "vectors": 9,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-15761",
+     "group": "KAFKA-15675",
+     "log": true,
+     "candidates": 7408,
+     "keywords": 0,
+     "vectors": 5,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-16121",
+     "group": "KAFKA-16120",
+     "log": false,
+     "candidates": 7555,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-16163",
+     "group": "KAFKA-16144",
+     "log": false,
+     "candidates": 7573,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-16170",
+     "group": "KAFKA-16144",
+     "log": false,
+     "candidates": 7576,
+     "keywords": 5,
+     "vectors": 7,
+     "fusion": 2
+    },
+    {
+     "key": "KAFKA-16423",
+     "group": "KAFKA-16392",
+     "log": false,
+     "candidates": 7683,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-16462",
+     "group": "KAFKA-16461",
+     "log": true,
+     "candidates": 7701,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-16464",
+     "group": "KAFKA-16461",
+     "log": true,
+     "candidates": 7702,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-16644",
+     "group": "KAFKA-16394",
+     "log": false,
+     "candidates": 7752,
+     "keywords": 7,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-16651",
+     "group": "KAFKA-16372",
+     "log": true,
+     "candidates": 7755,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "KAFKA-16662",
+     "group": "KAFKA-16583",
+     "log": true,
+     "candidates": 7759,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-17008",
+     "group": "KAFKA-16347",
+     "log": false,
+     "candidates": 7842,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 3
+    },
+    {
+     "key": "KAFKA-17307",
+     "group": "KAFKA-17121",
+     "log": false,
+     "candidates": 7937,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-17891",
+     "group": "KAFKA-17227",
+     "log": false,
+     "candidates": 8097,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 3
+    },
+    {
+     "key": "KAFKA-18524",
+     "group": "KAFKA-18089",
+     "log": true,
+     "candidates": 8251,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-18689",
+     "group": "KAFKA-17954",
+     "log": true,
+     "candidates": 8294,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-19014",
+     "group": "KAFKA-17184",
+     "log": false,
+     "candidates": 8368,
+     "keywords": 5,
+     "vectors": 10,
+     "fusion": 3
+    },
+    {
+     "key": "KAFKA-19538",
+     "group": "KAFKA-19520",
+     "log": true,
+     "candidates": 8505,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-19569",
+     "group": "KAFKA-14604",
+     "log": false,
+     "candidates": 8517,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-19991",
+     "group": "KAFKA-18679",
+     "log": false,
+     "candidates": 8648,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 4
+    },
+    {
+     "key": "KAFKA-20547",
+     "group": "KAFKA-17754",
+     "log": false,
+     "candidates": 8807,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-20935",
+     "group": "KAFKA-20842",
+     "log": false,
+     "candidates": 8959,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-20957",
+     "group": "KAFKA-20791",
+     "log": false,
+     "candidates": 8965,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-21079",
+     "group": "KAFKA-20721",
+     "log": false,
+     "candidates": 9007,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-21080",
+     "group": "KAFKA-19960",
+     "log": false,
+     "candidates": 9008,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "KAFKA-21364",
+     "group": "KAFKA-21298",
+     "log": true,
+     "candidates": 9123,
+     "keywords": 3,
+     "vectors": 10,
+     "fusion": 5
+    },
+    {
+     "key": "KAFKA-21401",
+     "group": "KAFKA-21306",
+     "log": false,
+     "candidates": 9135,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-21697",
+     "group": "KAFKA-21300",
+     "log": false,
+     "candidates": 9268,
+     "keywords": 2,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "KAFKA-21698",
+     "group": "KAFKA-21321",
+     "log": false,
+     "candidates": 9269,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    }
+   ]
+  },
+  "HBASE": {
+   "resolved": [
+    {
+     "key": "HBASE-362",
+     "group": "HBASE-288",
+     "log": false,
+     "candidates": 277,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-4834",
+     "group": "HBASE-3497",
+     "log": false,
+     "candidates": 2310,
+     "keywords": 1,
+     "vectors": 5,
+     "fusion": 2
+    },
+    {
+     "key": "HBASE-5054",
+     "group": "HBASE-4854",
+     "log": false,
+     "candidates": 2380,
+     "keywords": 8,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-7724",
+     "group": "HBASE-6060",
+     "log": false,
+     "candidates": 3397,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-7774",
+     "group": "HBASE-6265",
+     "log": false,
+     "candidates": 3411,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-9427",
+     "group": "HBASE-8781",
+     "log": true,
+     "candidates": 4215,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-9545",
+     "group": "HBASE-9498",
+     "log": false,
+     "candidates": 4276,
+     "keywords": 0,
+     "vectors": 10,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-10913",
+     "group": "HBASE-10622",
+     "log": false,
+     "candidates": 4951,
+     "keywords": 0,
+     "vectors": 3,
+     "fusion": 9
+    },
+    {
+     "key": "HBASE-11420",
+     "group": "HBASE-11052",
+     "log": false,
+     "candidates": 5172,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-11622",
+     "group": "HBASE-11609",
+     "log": true,
+     "candidates": 5352,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-11669",
+     "group": "HBASE-11575",
+     "log": false,
+     "candidates": 5366,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-11700",
+     "group": "HBASE-11648",
+     "log": false,
+     "candidates": 5382,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-11714",
+     "group": "HBASE-11374",
+     "log": true,
+     "candidates": 5388,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-12942",
+     "group": "HBASE-12393",
+     "log": true,
+     "candidates": 6024,
+     "keywords": 0,
+     "vectors": 4,
+     "fusion": 2
+    },
+    {
+     "key": "HBASE-13353",
+     "group": "HBASE-10728",
+     "log": false,
+     "candidates": 6204,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-14653",
+     "group": "HBASE-14291",
+     "log": true,
+     "candidates": 6798,
+     "keywords": 2,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HBASE-15922",
+     "group": "HBASE-15811",
+     "log": true,
+     "candidates": 7241,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-17075",
+     "group": "HBASE-16649",
+     "log": false,
+     "candidates": 7645,
+     "keywords": 0,
+     "vectors": 3,
+     "fusion": 3
+    },
+    {
+     "key": "HBASE-17113",
+     "group": "HBASE-17020",
+     "log": true,
+     "candidates": 7654,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-17992",
+     "group": "HBASE-16464",
+     "log": true,
+     "candidates": 7985,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-18531",
+     "group": "HBASE-15297",
+     "log": false,
+     "candidates": 8179,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-19040",
+     "group": "HBASE-15741",
+     "log": true,
+     "candidates": 8371,
+     "keywords": 2,
+     "vectors": 1,
+     "fusion": 2
+    },
+    {
+     "key": "HBASE-20157",
+     "group": "HBASE-16824",
+     "log": false,
+     "candidates": 8818,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-20551",
+     "group": "HBASE-19188",
+     "log": true,
+     "candidates": 8971,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 2
+    },
+    {
+     "key": "HBASE-20599",
+     "group": "HBASE-20531",
+     "log": true,
+     "candidates": 8990,
+     "keywords": 1,
+     "vectors": 4,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-20844",
+     "group": "HBASE-16011",
+     "log": false,
+     "candidates": 9082,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-21006",
+     "group": "HBASE-18036",
+     "log": false,
+     "candidates": 9127,
+     "keywords": 3,
+     "vectors": 2,
+     "fusion": 3
+    },
+    {
+     "key": "HBASE-21130",
+     "group": "HBASE-21069",
+     "log": true,
+     "candidates": 9185,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-21919",
+     "group": "HBASE-20690",
+     "log": true,
+     "candidates": 9443,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-22667",
+     "group": "HBASE-21069",
+     "log": true,
+     "candidates": 9703,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 7
+    },
+    {
+     "key": "HBASE-22693",
+     "group": "HBASE-22095",
+     "log": false,
+     "candidates": 9711,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-22818",
+     "group": "HBASE-20784",
+     "log": false,
+     "candidates": 9744,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-26763",
+     "group": "HBASE-25631",
+     "log": true,
+     "candidates": 10754,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-28519",
+     "group": "HBASE-28376",
+     "log": true,
+     "candidates": 11673,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-28909",
+     "group": "HBASE-28877",
+     "log": false,
+     "candidates": 11786,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-29007",
+     "group": "HBASE-28376",
+     "log": true,
+     "candidates": 11816,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    }
+   ],
+   "opened": [
+    {
+     "key": "HBASE-187",
+     "group": "HBASE-141",
+     "log": false,
+     "candidates": 119,
+     "keywords": 0,
+     "vectors": 10,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-344",
+     "group": "HBASE-288",
+     "log": false,
+     "candidates": 290,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-362",
+     "group": "HBASE-288",
+     "log": false,
+     "candidates": 308,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-1060",
+     "group": "HBASE-1060",
+     "log": true,
+     "candidates": 709,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 7
+    },
+    {
+     "key": "HBASE-2280",
+     "group": "HBASE-2063",
+     "log": false,
+     "candidates": 1399,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-2627",
+     "group": "HBASE-2616",
+     "log": false,
+     "candidates": 1559,
+     "keywords": 2,
+     "vectors": 9,
+     "fusion": 4
+    },
+    {
+     "key": "HBASE-3379",
+     "group": "HBASE-3285",
+     "log": true,
+     "candidates": 1984,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-4834",
+     "group": "HBASE-3497",
+     "log": false,
+     "candidates": 2642,
+     "keywords": 1,
+     "vectors": 7,
+     "fusion": 2
+    },
+    {
+     "key": "HBASE-5054",
+     "group": "HBASE-4854",
+     "log": false,
+     "candidates": 2750,
+     "keywords": 10,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-5834",
+     "group": "HBASE-4931",
+     "log": false,
+     "candidates": 3066,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 5
+    },
+    {
+     "key": "HBASE-5968",
+     "group": "HBASE-1299",
+     "log": false,
+     "candidates": 3135,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-6151",
+     "group": "HBASE-4470",
+     "log": true,
+     "candidates": 3221,
+     "keywords": 2,
+     "vectors": 0,
+     "fusion": 3
+    },
+    {
+     "key": "HBASE-6196",
+     "group": "HBASE-5876",
+     "log": false,
+     "candidates": 3243,
+     "keywords": 2,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HBASE-6534",
+     "group": "HBASE-6533",
+     "log": true,
+     "candidates": 3416,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-6535",
+     "group": "HBASE-6533",
+     "log": false,
+     "candidates": 3417,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-6536",
+     "group": "HBASE-6533",
+     "log": false,
+     "candidates": 3418,
+     "keywords": 2,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HBASE-6762",
+     "group": "HBASE-6761",
+     "log": false,
+     "candidates": 3538,
+     "keywords": 1,
+     "vectors": 4,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-7724",
+     "group": "HBASE-6060",
+     "log": false,
+     "candidates": 3992,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-7774",
+     "group": "HBASE-6265",
+     "log": false,
+     "candidates": 4017,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-8212",
+     "group": "HBASE-8207",
+     "log": false,
+     "candidates": 4248,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-8251",
+     "group": "HBASE-7824",
+     "log": false,
+     "candidates": 4272,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-8490",
+     "group": "HBASE-5356",
+     "log": true,
+     "candidates": 4401,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 4
+    },
+    {
+     "key": "HBASE-8612",
+     "group": "HBASE-8590",
+     "log": true,
+     "candidates": 4470,
+     "keywords": 7,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-9427",
+     "group": "HBASE-8781",
+     "log": true,
+     "candidates": 4922,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-9545",
+     "group": "HBASE-9498",
+     "log": false,
+     "candidates": 4996,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-9760",
+     "group": "HBASE-8859",
+     "log": false,
+     "candidates": 5116,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-10913",
+     "group": "HBASE-10622",
+     "log": false,
+     "candidates": 5714,
+     "keywords": 0,
+     "vectors": 3,
+     "fusion": 8
+    },
+    {
+     "key": "HBASE-11420",
+     "group": "HBASE-11052",
+     "log": false,
+     "candidates": 5932,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-11612",
+     "group": "HBASE-11333",
+     "log": false,
+     "candidates": 6038,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-11613",
+     "group": "HBASE-10728",
+     "log": false,
+     "candidates": 6039,
+     "keywords": 0,
+     "vectors": 10,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-11622",
+     "group": "HBASE-11609",
+     "log": true,
+     "candidates": 6044,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-11669",
+     "group": "HBASE-11575",
+     "log": false,
+     "candidates": 6066,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-11700",
+     "group": "HBASE-11648",
+     "log": false,
+     "candidates": 6077,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-11714",
+     "group": "HBASE-11374",
+     "log": true,
+     "candidates": 6085,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-12018",
+     "group": "HBASE-11983",
+     "log": false,
+     "candidates": 6205,
+     "keywords": 7,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-12129",
+     "group": "HBASE-12074",
+     "log": true,
+     "candidates": 6262,
+     "keywords": 1,
+     "vectors": 6,
+     "fusion": 3
+    },
+    {
+     "key": "HBASE-12299",
+     "group": "HBASE-12294",
+     "log": false,
+     "candidates": 6362,
+     "keywords": 3,
+     "vectors": 0,
+     "fusion": 6
+    },
+    {
+     "key": "HBASE-12443",
+     "group": "HBASE-11419",
+     "log": true,
+     "candidates": 6432,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-12717",
+     "group": "HBASE-12716",
+     "log": true,
+     "candidates": 6557,
+     "keywords": 1,
+     "vectors": 7,
+     "fusion": 2
+    },
+    {
+     "key": "HBASE-12942",
+     "group": "HBASE-12393",
+     "log": true,
+     "candidates": 6673,
+     "keywords": 0,
+     "vectors": 4,
+     "fusion": 3
+    },
+    {
+     "key": "HBASE-13353",
+     "group": "HBASE-10728",
+     "log": false,
+     "candidates": 6879,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-13570",
+     "group": "HBASE-13490",
+     "log": false,
+     "candidates": 6970,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-14653",
+     "group": "HBASE-14291",
+     "log": true,
+     "candidates": 7490,
+     "keywords": 2,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HBASE-14811",
+     "group": "HBASE-14777",
+     "log": false,
+     "candidates": 7568,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-15230",
+     "group": "HBASE-15230",
+     "log": false,
+     "candidates": 7766,
+     "keywords": 6,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-15922",
+     "group": "HBASE-15811",
+     "log": true,
+     "candidates": 8047,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-16387",
+     "group": "HBASE-16363",
+     "log": false,
+     "candidates": 8256,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-16555",
+     "group": "HBASE-12909",
+     "log": false,
+     "candidates": 8317,
+     "keywords": 8,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-16628",
+     "group": "HBASE-16622",
+     "log": false,
+     "candidates": 8345,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 3
+    },
+    {
+     "key": "HBASE-17031",
+     "group": "HBASE-16498",
+     "log": true,
+     "candidates": 8493,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 2
+    },
+    {
+     "key": "HBASE-17075",
+     "group": "HBASE-16649",
+     "log": false,
+     "candidates": 8513,
+     "keywords": 0,
+     "vectors": 3,
+     "fusion": 2
+    },
+    {
+     "key": "HBASE-17113",
+     "group": "HBASE-17020",
+     "log": true,
+     "candidates": 8528,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-17545",
+     "group": "HBASE-16785",
+     "log": false,
+     "candidates": 8680,
+     "keywords": 10,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-17560",
+     "group": "HBASE-15328",
+     "log": true,
+     "candidates": 8686,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-17635",
+     "group": "HBASE-17460",
+     "log": false,
+     "candidates": 8715,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 5
+    },
+    {
+     "key": "HBASE-17992",
+     "group": "HBASE-16464",
+     "log": true,
+     "candidates": 8860,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-18531",
+     "group": "HBASE-15297",
+     "log": false,
+     "candidates": 9082,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-18669",
+     "group": "HBASE-18461",
+     "log": false,
+     "candidates": 9141,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-18903",
+     "group": "HBASE-17441",
+     "log": false,
+     "candidates": 9221,
+     "keywords": 0,
+     "vectors": 4,
+     "fusion": 8
+    },
+    {
+     "key": "HBASE-19040",
+     "group": "HBASE-15741",
+     "log": true,
+     "candidates": 9283,
+     "keywords": 2,
+     "vectors": 1,
+     "fusion": 2
+    },
+    {
+     "key": "HBASE-19565",
+     "group": "HBASE-19542",
+     "log": true,
+     "candidates": 9511,
+     "keywords": 3,
+     "vectors": 0,
+     "fusion": 5
+    },
+    {
+     "key": "HBASE-19776",
+     "group": "HBASE-19775",
+     "log": true,
+     "candidates": 9600,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-20076",
+     "group": "HBASE-20070",
+     "log": false,
+     "candidates": 9725,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-20157",
+     "group": "HBASE-16824",
+     "log": false,
+     "candidates": 9752,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-20353",
+     "group": "HBASE-20007",
+     "log": true,
+     "candidates": 9835,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 3
+    },
+    {
+     "key": "HBASE-20468",
+     "group": "HBASE-19924",
+     "log": false,
+     "candidates": 9885,
+     "keywords": 2,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-20472",
+     "group": "HBASE-17115",
+     "log": true,
+     "candidates": 9887,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 7
+    },
+    {
+     "key": "HBASE-20551",
+     "group": "HBASE-19188",
+     "log": true,
+     "candidates": 9917,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 2
+    },
+    {
+     "key": "HBASE-20580",
+     "group": "HBASE-20544",
+     "log": false,
+     "candidates": 9928,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-20599",
+     "group": "HBASE-20531",
+     "log": true,
+     "candidates": 9942,
+     "keywords": 1,
+     "vectors": 4,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-20844",
+     "group": "HBASE-16011",
+     "log": false,
+     "candidates": 10071,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-21006",
+     "group": "HBASE-18036",
+     "log": false,
+     "candidates": 10131,
+     "keywords": 3,
+     "vectors": 2,
+     "fusion": 3
+    },
+    {
+     "key": "HBASE-21043",
+     "group": "HBASE-20968",
+     "log": false,
+     "candidates": 10147,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-21111",
+     "group": "HBASE-20993",
+     "log": false,
+     "candidates": 10181,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-21130",
+     "group": "HBASE-21069",
+     "log": true,
+     "candidates": 10189,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-21139",
+     "group": "HBASE-21136",
+     "log": true,
+     "candidates": 10196,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-21218",
+     "group": "HBASE-20690",
+     "log": true,
+     "candidates": 10226,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HBASE-21608",
+     "group": "HBASE-21225",
+     "log": false,
+     "candidates": 10380,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HBASE-21755",
+     "group": "HBASE-21688",
+     "log": true,
+     "candidates": 10433,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-21891",
+     "group": "HBASE-20662",
+     "log": false,
+     "candidates": 10482,
+     "keywords": 2,
+     "vectors": 4,
+     "fusion": 2
+    },
+    {
+     "key": "HBASE-21919",
+     "group": "HBASE-20690",
+     "log": true,
+     "candidates": 10493,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-22667",
+     "group": "HBASE-21069",
+     "log": true,
+     "candidates": 10791,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 7
+    },
+    {
+     "key": "HBASE-22693",
+     "group": "HBASE-22095",
+     "log": false,
+     "candidates": 10800,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-22761",
+     "group": "HBASE-22539",
+     "log": true,
+     "candidates": 10820,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-22818",
+     "group": "HBASE-20784",
+     "log": false,
+     "candidates": 10838,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-23036",
+     "group": "HBASE-21596",
+     "log": false,
+     "candidates": 10921,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-23061",
+     "group": "HBASE-23015",
+     "log": true,
+     "candidates": 10932,
+     "keywords": 5,
+     "vectors": 3,
+     "fusion": 2
+    },
+    {
+     "key": "HBASE-23074",
+     "group": "HBASE-22710",
+     "log": false,
+     "candidates": 10934,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-23173",
+     "group": "HBASE-22739",
+     "log": true,
+     "candidates": 10978,
+     "keywords": 2,
+     "vectors": 1,
+     "fusion": 2
+    },
+    {
+     "key": "HBASE-23211",
+     "group": "HBASE-23199",
+     "log": false,
+     "candidates": 11000,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-24042",
+     "group": "HBASE-22732",
+     "log": false,
+     "candidates": 11189,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-24372",
+     "group": "HBASE-24135",
+     "log": true,
+     "candidates": 11293,
+     "keywords": 0,
+     "vectors": 10,
+     "fusion": 9
+    },
+    {
+     "key": "HBASE-25314",
+     "group": "HBASE-25313",
+     "log": false,
+     "candidates": 11585,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-25344",
+     "group": "HBASE-25340",
+     "log": false,
+     "candidates": 11595,
+     "keywords": 4,
+     "vectors": 0,
+     "fusion": 7
+    },
+    {
+     "key": "HBASE-25618",
+     "group": "HBASE-25385",
+     "log": false,
+     "candidates": 11702,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-26763",
+     "group": "HBASE-25631",
+     "log": true,
+     "candidates": 12052,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-28437",
+     "group": "HBASE-26092",
+     "log": false,
+     "candidates": 12667,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-28519",
+     "group": "HBASE-28376",
+     "log": true,
+     "candidates": 12691,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-28909",
+     "group": "HBASE-28877",
+     "log": false,
+     "candidates": 12828,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-28964",
+     "group": "HBASE-28930",
+     "log": false,
+     "candidates": 12854,
+     "keywords": 6,
+     "vectors": 1,
+     "fusion": 2
+    },
+    {
+     "key": "HBASE-29007",
+     "group": "HBASE-28376",
+     "log": true,
+     "candidates": 12872,
+     "keywords": 1,
+     "vectors": 6,
+     "fusion": 3
+    },
+    {
+     "key": "HBASE-29237",
+     "group": "HBASE-28123",
+     "log": false,
+     "candidates": 12956,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HBASE-29322",
+     "group": "HBASE-28123",
+     "log": false,
+     "candidates": 12986,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-29324",
+     "group": "HBASE-29181",
+     "log": true,
+     "candidates": 12987,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-29564",
+     "group": "HBASE-29453",
+     "log": false,
+     "candidates": 13074,
+     "keywords": 1,
+     "vectors": 7,
+     "fusion": 1
+    },
+    {
+     "key": "HBASE-29605",
+     "group": "HBASE-29547",
+     "log": true,
+     "candidates": 13092,
+     "keywords": 2,
+     "vectors": 1,
+     "fusion": 1
+    }
+   ]
+  },
+  "HADOOP": {
+   "resolved": [
+    {
+     "key": "HADOOP-448",
+     "group": "HADOOP-448",
+     "log": false,
+     "candidates": 169,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-1491",
+     "group": "HADOOP-1396",
+     "log": false,
+     "candidates": 657,
+     "keywords": 0,
+     "vectors": 8,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-1497",
+     "group": "HADOOP-146",
+     "log": false,
+     "candidates": 660,
+     "keywords": 0,
+     "vectors": 3,
+     "fusion": 7
+    },
+    {
+     "key": "HADOOP-2475",
+     "group": "HADOOP-2422",
+     "log": false,
+     "candidates": 994,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-3802",
+     "group": "HADOOP-3758",
+     "log": true,
+     "candidates": 1578,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-6501",
+     "group": "HADOOP-6229",
+     "log": true,
+     "candidates": 2630,
+     "keywords": 4,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-7456",
+     "group": "HADOOP-6833",
+     "log": true,
+     "candidates": 2973,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-7464",
+     "group": "HADOOP-7174",
+     "log": false,
+     "candidates": 2976,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-8625",
+     "group": "HADOOP-6799",
+     "log": false,
+     "candidates": 3475,
+     "keywords": 2,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-8802",
+     "group": "HADOOP-7290",
+     "log": true,
+     "candidates": 3545,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-10165",
+     "group": "HADOOP-10058",
+     "log": true,
+     "candidates": 4072,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-10194",
+     "group": "HADOOP-10194",
+     "log": false,
+     "candidates": 4081,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-11019",
+     "group": "HADOOP-10125",
+     "log": false,
+     "candidates": 4484,
+     "keywords": 2,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-11200",
+     "group": "HADOOP-11083",
+     "log": false,
+     "candidates": 4570,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-11290",
+     "group": "HADOOP-10972",
+     "log": false,
+     "candidates": 4622,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 5
+    },
+    {
+     "key": "HADOOP-11425",
+     "group": "HADOOP-10144",
+     "log": false,
+     "candidates": 4688,
+     "keywords": 1,
+     "vectors": 8,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-11474",
+     "group": "HADOOP-11473",
+     "log": false,
+     "candidates": 4730,
+     "keywords": 3,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-11502",
+     "group": "HADOOP-11350",
+     "log": false,
+     "candidates": 4741,
+     "keywords": 2,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-11560",
+     "group": "HADOOP-10144",
+     "log": true,
+     "candidates": 4785,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 8
+    },
+    {
+     "key": "HADOOP-11784",
+     "group": "HADOOP-10144",
+     "log": true,
+     "candidates": 4924,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 3
+    },
+    {
+     "key": "HADOOP-12033",
+     "group": "HADOOP-12033",
+     "log": true,
+     "candidates": 5022,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-12884",
+     "group": "HADOOP-12634",
+     "log": false,
+     "candidates": 5329,
+     "keywords": 1,
+     "vectors": 5,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-13173",
+     "group": "HADOOP-12954",
+     "log": true,
+     "candidates": 5431,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-13216",
+     "group": "HADOOP-13138",
+     "log": true,
+     "candidates": 5442,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-14022",
+     "group": "HADOOP-10511",
+     "log": true,
+     "candidates": 5692,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-14342",
+     "group": "HADOOP-14270",
+     "log": false,
+     "candidates": 5786,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 3
+    },
+    {
+     "key": "HADOOP-14604",
+     "group": "HADOOP-14604",
+     "log": false,
+     "candidates": 5883,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-15519",
+     "group": "HADOOP-15445",
+     "log": false,
+     "candidates": 6156,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-15746",
+     "group": "HADOOP-15644",
+     "log": false,
+     "candidates": 6225,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-16021",
+     "group": "HADOOP-13138",
+     "log": true,
+     "candidates": 6293,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-17070",
+     "group": "HADOOP-16255",
+     "log": false,
+     "candidates": 6555,
+     "keywords": 2,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-17427",
+     "group": "HADOOP-17186",
+     "log": false,
+     "candidates": 6648,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-17522",
+     "group": "HADOOP-17120",
+     "log": true,
+     "candidates": 6679,
+     "keywords": 9,
+     "vectors": 6,
+     "fusion": 6
+    },
+    {
+     "key": "HADOOP-17916",
+     "group": "HADOOP-17891",
+     "log": false,
+     "candidates": 6783,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-18037",
+     "group": "HADOOP-17796",
+     "log": false,
+     "candidates": 6825,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-18331",
+     "group": "HADOOP-18160",
+     "log": true,
+     "candidates": 6894,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-18423",
+     "group": "HADOOP-18085",
+     "log": true,
+     "candidates": 6920,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    }
+   ],
+   "opened": [
+    {
+     "key": "HADOOP-56",
+     "group": "HADOOP-19",
+     "log": false,
+     "candidates": 27,
+     "keywords": 1,
+     "vectors": 4,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-158",
+     "group": "HADOOP-146",
+     "log": false,
+     "candidates": 89,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-244",
+     "group": "HADOOP-225",
+     "log": true,
+     "candidates": 133,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-367",
+     "group": "HADOOP-104",
+     "log": true,
+     "candidates": 195,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-390",
+     "group": "HADOOP-389",
+     "log": false,
+     "candidates": 209,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-448",
+     "group": "HADOOP-448",
+     "log": false,
+     "candidates": 236,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-467",
+     "group": "HADOOP-461",
+     "log": false,
+     "candidates": 246,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-753",
+     "group": "HADOOP-750",
+     "log": false,
+     "candidates": 399,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-775",
+     "group": "HADOOP-546",
+     "log": false,
+     "candidates": 410,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-826",
+     "group": "HADOOP-596",
+     "log": false,
+     "candidates": 440,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-1491",
+     "group": "HADOOP-1396",
+     "log": false,
+     "candidates": 788,
+     "keywords": 0,
+     "vectors": 9,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-1497",
+     "group": "HADOOP-146",
+     "log": false,
+     "candidates": 792,
+     "keywords": 0,
+     "vectors": 4,
+     "fusion": 8
+    },
+    {
+     "key": "HADOOP-1645",
+     "group": "HADOOP-1640",
+     "log": true,
+     "candidates": 851,
+     "keywords": 2,
+     "vectors": 10,
+     "fusion": 4
+    },
+    {
+     "key": "HADOOP-1804",
+     "group": "HADOOP-1749",
+     "log": true,
+     "candidates": 911,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-2087",
+     "group": "HADOOP-1130",
+     "log": true,
+     "candidates": 1025,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-2475",
+     "group": "HADOOP-2422",
+     "log": false,
+     "candidates": 1140,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-2477",
+     "group": "HADOOP-2476",
+     "log": true,
+     "candidates": 1142,
+     "keywords": 1,
+     "vectors": 3,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-2935",
+     "group": "HADOOP-2756",
+     "log": true,
+     "candidates": 1311,
+     "keywords": 2,
+     "vectors": 3,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-2998",
+     "group": "HADOOP-2067",
+     "log": false,
+     "candidates": 1351,
+     "keywords": 0,
+     "vectors": 6,
+     "fusion": 8
+    },
+    {
+     "key": "HADOOP-3641",
+     "group": "HADOOP-3639",
+     "log": true,
+     "candidates": 1701,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-3802",
+     "group": "HADOOP-3758",
+     "log": true,
+     "candidates": 1773,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-3804",
+     "group": "HADOOP-3776",
+     "log": true,
+     "candidates": 1774,
+     "keywords": 0,
+     "vectors": 6,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-3960",
+     "group": "HADOOP-3950",
+     "log": false,
+     "candidates": 1840,
+     "keywords": 1,
+     "vectors": 8,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-4137",
+     "group": "HADOOP-3422",
+     "log": true,
+     "candidates": 1900,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-4289",
+     "group": "HADOOP-4288",
+     "log": false,
+     "candidates": 1980,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-4362",
+     "group": "HADOOP-4351",
+     "log": true,
+     "candidates": 2022,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-5244",
+     "group": "HADOOP-4780",
+     "log": true,
+     "candidates": 2415,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-5685",
+     "group": "HADOOP-4503",
+     "log": false,
+     "candidates": 2614,
+     "keywords": 0,
+     "vectors": 8,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-5990",
+     "group": "HADOOP-5937",
+     "log": false,
+     "candidates": 2727,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-6032",
+     "group": "HADOOP-5489",
+     "log": false,
+     "candidates": 2736,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-6168",
+     "group": "HADOOP-6167",
+     "log": false,
+     "candidates": 2782,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-6387",
+     "group": "HADOOP-6387",
+     "log": false,
+     "candidates": 2874,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-6501",
+     "group": "HADOOP-6229",
+     "log": true,
+     "candidates": 2916,
+     "keywords": 4,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-6565",
+     "group": "HADOOP-6554",
+     "log": false,
+     "candidates": 2950,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-7345",
+     "group": "HADOOP-7327",
+     "log": true,
+     "candidates": 3312,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-7394",
+     "group": "HADOOP-7303",
+     "log": true,
+     "candidates": 3332,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-7453",
+     "group": "HADOOP-7111",
+     "log": false,
+     "candidates": 3351,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-7456",
+     "group": "HADOOP-6833",
+     "log": true,
+     "candidates": 3352,
+     "keywords": 2,
+     "vectors": 0,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-7464",
+     "group": "HADOOP-7174",
+     "log": false,
+     "candidates": 3357,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-8019",
+     "group": "HADOOP-8018",
+     "log": false,
+     "candidates": 3661,
+     "keywords": 3,
+     "vectors": 9,
+     "fusion": 3
+    },
+    {
+     "key": "HADOOP-8056",
+     "group": "HADOOP-11199",
+     "log": false,
+     "candidates": 3683,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-8196",
+     "group": "HADOOP-7868",
+     "log": false,
+     "candidates": 3747,
+     "keywords": 2,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-8442",
+     "group": "HADOOP-8397",
+     "log": true,
+     "candidates": 3877,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-8496",
+     "group": "HADOOP-8168",
+     "log": false,
+     "candidates": 3911,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-8542",
+     "group": "HADOOP-8110",
+     "log": true,
+     "candidates": 3935,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-8577",
+     "group": "HADOOP-8390",
+     "log": true,
+     "candidates": 3953,
+     "keywords": 1,
+     "vectors": 8,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-8625",
+     "group": "HADOOP-6799",
+     "log": false,
+     "candidates": 3980,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-8641",
+     "group": "HADOOP-6221",
+     "log": false,
+     "candidates": 3991,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-8735",
+     "group": "HADOOP-8727",
+     "log": false,
+     "candidates": 4059,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-8802",
+     "group": "HADOOP-7290",
+     "log": true,
+     "candidates": 4099,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-9423",
+     "group": "HADOOP-8921",
+     "log": false,
+     "candidates": 4407,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-9505",
+     "group": "HADOOP-9114",
+     "log": true,
+     "candidates": 4461,
+     "keywords": 9,
+     "vectors": 7,
+     "fusion": 3
+    },
+    {
+     "key": "HADOOP-9641",
+     "group": "HADOOP-9557",
+     "log": false,
+     "candidates": 4536,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-9645",
+     "group": "HADOOP-9363",
+     "log": true,
+     "candidates": 4539,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-9647",
+     "group": "HADOOP-9646",
+     "log": true,
+     "candidates": 4541,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-9666",
+     "group": "HADOOP-12033",
+     "log": true,
+     "candidates": 4550,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-9767",
+     "group": "HADOOP-9507",
+     "log": false,
+     "candidates": 4603,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-9783",
+     "group": "HADOOP-9782",
+     "log": false,
+     "candidates": 4611,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 9
+    },
+    {
+     "key": "HADOOP-9807",
+     "group": "HADOOP-9527",
+     "log": false,
+     "candidates": 4622,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-9935",
+     "group": "HADOOP-8738",
+     "log": false,
+     "candidates": 4685,
+     "keywords": 7,
+     "vectors": 4,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-9941",
+     "group": "HADOOP-9087",
+     "log": false,
+     "candidates": 4686,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-9963",
+     "group": "HADOOP-10194",
+     "log": false,
+     "candidates": 4694,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-10061",
+     "group": "HADOOP-10058",
+     "log": true,
+     "candidates": 4742,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-10117",
+     "group": "HADOOP-10110",
+     "log": false,
+     "candidates": 4772,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-10165",
+     "group": "HADOOP-10058",
+     "log": true,
+     "candidates": 4796,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-10170",
+     "group": "HADOOP-10110",
+     "log": false,
+     "candidates": 4799,
+     "keywords": 2,
+     "vectors": 3,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-10194",
+     "group": "HADOOP-10194",
+     "log": false,
+     "candidates": 4809,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-10233",
+     "group": "HADOOP-10233",
+     "log": false,
+     "candidates": 4830,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-10324",
+     "group": "HADOOP-10273",
+     "log": false,
+     "candidates": 4893,
+     "keywords": 2,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-10331",
+     "group": "HADOOP-10296",
+     "log": false,
+     "candidates": 4899,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-10511",
+     "group": "HADOOP-10511",
+     "log": false,
+     "candidates": 4985,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-10869",
+     "group": "HADOOP-10224",
+     "log": false,
+     "candidates": 5132,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-10958",
+     "group": "HADOOP-10957",
+     "log": false,
+     "candidates": 5181,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 5
+    },
+    {
+     "key": "HADOOP-11019",
+     "group": "HADOOP-10125",
+     "log": false,
+     "candidates": 5213,
+     "keywords": 2,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-11119",
+     "group": "HADOOP-11119",
+     "log": false,
+     "candidates": 5267,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-11199",
+     "group": "HADOOP-11199",
+     "log": false,
+     "candidates": 5318,
+     "keywords": 0,
+     "vectors": 7,
+     "fusion": 8
+    },
+    {
+     "key": "HADOOP-11200",
+     "group": "HADOOP-11083",
+     "log": false,
+     "candidates": 5319,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-11274",
+     "group": "HADOOP-11209",
+     "log": true,
+     "candidates": 5367,
+     "keywords": 5,
+     "vectors": 2,
+     "fusion": 4
+    },
+    {
+     "key": "HADOOP-11290",
+     "group": "HADOOP-10972",
+     "log": false,
+     "candidates": 5378,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 5
+    },
+    {
+     "key": "HADOOP-11425",
+     "group": "HADOOP-10144",
+     "log": false,
+     "candidates": 5455,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-11434",
+     "group": "HADOOP-11039",
+     "log": false,
+     "candidates": 5459,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-11438",
+     "group": "HADOOP-11437",
+     "log": false,
+     "candidates": 5463,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-11443",
+     "group": "HADOOP-11365",
+     "log": false,
+     "candidates": 5464,
+     "keywords": 0,
+     "vectors": 3,
+     "fusion": 5
+    },
+    {
+     "key": "HADOOP-11458",
+     "group": "HADOOP-11458",
+     "log": false,
+     "candidates": 5474,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 4
+    },
+    {
+     "key": "HADOOP-11474",
+     "group": "HADOOP-11473",
+     "log": false,
+     "candidates": 5483,
+     "keywords": 3,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-11502",
+     "group": "HADOOP-11350",
+     "log": false,
+     "candidates": 5499,
+     "keywords": 2,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-11560",
+     "group": "HADOOP-10144",
+     "log": true,
+     "candidates": 5523,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-11763",
+     "group": "HADOOP-11754",
+     "log": true,
+     "candidates": 5614,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-11784",
+     "group": "HADOOP-10144",
+     "log": true,
+     "candidates": 5623,
+     "keywords": 0,
+     "vectors": 3,
+     "fusion": 5
+    },
+    {
+     "key": "HADOOP-11855",
+     "group": "HADOOP-10290",
+     "log": false,
+     "candidates": 5652,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-11888",
+     "group": "HADOOP-11628",
+     "log": true,
+     "candidates": 5667,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-11946",
+     "group": "HADOOP-11086",
+     "log": false,
+     "candidates": 5689,
+     "keywords": 3,
+     "vectors": 0,
+     "fusion": 5
+    },
+    {
+     "key": "HADOOP-12033",
+     "group": "HADOOP-12033",
+     "log": true,
+     "candidates": 5731,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-12094",
+     "group": "HADOOP-12094",
+     "log": false,
+     "candidates": 5766,
+     "keywords": 1,
+     "vectors": 3,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-12238",
+     "group": "HADOOP-12192",
+     "log": false,
+     "candidates": 5813,
+     "keywords": 0,
+     "vectors": 8,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-12300",
+     "group": "HADOOP-11968",
+     "log": false,
+     "candidates": 5833,
+     "keywords": 4,
+     "vectors": 1,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-12425",
+     "group": "HADOOP-12230",
+     "log": false,
+     "candidates": 5874,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-12462",
+     "group": "HADOOP-12454",
+     "log": false,
+     "candidates": 5889,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-12842",
+     "group": "HADOOP-12842",
+     "log": true,
+     "candidates": 6057,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-12884",
+     "group": "HADOOP-12634",
+     "log": false,
+     "candidates": 6074,
+     "keywords": 1,
+     "vectors": 5,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-12961",
+     "group": "HADOOP-12378",
+     "log": false,
+     "candidates": 6102,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-12966",
+     "group": "HADOOP-12955",
+     "log": false,
+     "candidates": 6105,
+     "keywords": 3,
+     "vectors": 3,
+     "fusion": 3
+    },
+    {
+     "key": "HADOOP-13173",
+     "group": "HADOOP-12954",
+     "log": true,
+     "candidates": 6186,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-13216",
+     "group": "HADOOP-13138",
+     "log": true,
+     "candidates": 6207,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-13339",
+     "group": "HADOOP-11361",
+     "log": false,
+     "candidates": 6252,
+     "keywords": 2,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-13472",
+     "group": "HADOOP-12671",
+     "log": false,
+     "candidates": 6307,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-13657",
+     "group": "HADOOP-11780",
+     "log": false,
+     "candidates": 6378,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-13807",
+     "group": "HADOOP-13805",
+     "log": false,
+     "candidates": 6424,
+     "keywords": 2,
+     "vectors": 4,
+     "fusion": 3
+    },
+    {
+     "key": "HADOOP-14022",
+     "group": "HADOOP-10511",
+     "log": true,
+     "candidates": 6514,
+     "keywords": 2,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-14151",
+     "group": "HADOOP-13734",
+     "log": false,
+     "candidates": 6562,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 3
+    },
+    {
+     "key": "HADOOP-14189",
+     "group": "HADOOP-10738",
+     "log": false,
+     "candidates": 6576,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-14262",
+     "group": "HADOOP-14198",
+     "log": false,
+     "candidates": 6600,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-14342",
+     "group": "HADOOP-14270",
+     "log": false,
+     "candidates": 6637,
+     "keywords": 0,
+     "vectors": 2,
+     "fusion": 3
+    },
+    {
+     "key": "HADOOP-14441",
+     "group": "HADOOP-14134",
+     "log": false,
+     "candidates": 6684,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-14604",
+     "group": "HADOOP-14604",
+     "log": false,
+     "candidates": 6738,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-14636",
+     "group": "HADOOP-14030",
+     "log": true,
+     "candidates": 6748,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-14828",
+     "group": "HADOOP-11398",
+     "log": false,
+     "candidates": 6800,
+     "keywords": 2,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-14974",
+     "group": "HADOOP-14954",
+     "log": true,
+     "candidates": 6858,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-15043",
+     "group": "HADOOP-13577",
+     "log": false,
+     "candidates": 6890,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-15315",
+     "group": "HADOOP-12862",
+     "log": false,
+     "candidates": 6998,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-15519",
+     "group": "HADOOP-15445",
+     "log": false,
+     "candidates": 7078,
+     "keywords": 1,
+     "vectors": 0,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-15535",
+     "group": "HADOOP-13577",
+     "log": false,
+     "candidates": 7085,
+     "keywords": 2,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-15746",
+     "group": "HADOOP-15644",
+     "log": false,
+     "candidates": 7154,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-16007",
+     "group": "HADOOP-15973",
+     "log": false,
+     "candidates": 7236,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 7
+    },
+    {
+     "key": "HADOOP-16021",
+     "group": "HADOOP-13138",
+     "log": true,
+     "candidates": 7243,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-16024",
+     "group": "HADOOP-16016",
+     "log": true,
+     "candidates": 7245,
+     "keywords": 0,
+     "vectors": 4,
+     "fusion": 3
+    },
+    {
+     "key": "HADOOP-16060",
+     "group": "HADOOP-13577",
+     "log": false,
+     "candidates": 7256,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-16106",
+     "group": "HADOOP-16098",
+     "log": false,
+     "candidates": 7274,
+     "keywords": 0,
+     "vectors": 1,
+     "fusion": 5
+    },
+    {
+     "key": "HADOOP-17034",
+     "group": "HADOOP-16768",
+     "log": false,
+     "candidates": 7520,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-17070",
+     "group": "HADOOP-16255",
+     "log": false,
+     "candidates": 7538,
+     "keywords": 2,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-17219",
+     "group": "HADOOP-17096",
+     "log": false,
+     "candidates": 7548,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-17361",
+     "group": "HADOOP-17340",
+     "log": true,
+     "candidates": 7639,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-17427",
+     "group": "HADOOP-17186",
+     "log": false,
+     "candidates": 7659,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-17522",
+     "group": "HADOOP-17120",
+     "log": true,
+     "candidates": 7686,
+     "keywords": 10,
+     "vectors": 7,
+     "fusion": 7
+    },
+    {
+     "key": "HADOOP-17916",
+     "group": "HADOOP-17891",
+     "log": false,
+     "candidates": 7829,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-18037",
+     "group": "HADOOP-17796",
+     "log": false,
+     "candidates": 7887,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-18092",
+     "group": "HADOOP-17593",
+     "log": false,
+     "candidates": 7909,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-18157",
+     "group": "HADOOP-18019",
+     "log": true,
+     "candidates": 7933,
+     "keywords": 2,
+     "vectors": 0,
+     "fusion": 2
+    },
+    {
+     "key": "HADOOP-18331",
+     "group": "HADOOP-18160",
+     "log": true,
+     "candidates": 7985,
+     "keywords": 1,
+     "vectors": 1,
+     "fusion": 1
+    },
+    {
+     "key": "HADOOP-18423",
+     "group": "HADOOP-18085",
+     "log": true,
+     "candidates": 8011,
+     "keywords": 0,
+     "vectors": 0,
+     "fusion": 0
+    },
+    {
+     "key": "HADOOP-18432",
+     "group": "HADOOP-18401",
+     "log": false,
+     "candidates": 8017,
+     "keywords": 1,
+     "vectors": 2,
+     "fusion": 1
+    }
+   ]
+  }
+ }
+}
