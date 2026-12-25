@@ -81,7 +81,7 @@ def test_zones_and_neighbours():
 def test_same_zone_does_not_mix_frames_and_inches():
     assert same_zone(380, 399) and not same_zone(380, 401)
     assert same_zone(25, 26) and not same_zone(25, 28)  # numéros de cadre
-    assert not same_zone(99, 101) and not same_zone(None, 25)
+    assert not same_zone(99, 101) and not same_zone(101, 99) and not same_zone(None, 25)
 
 
 def test_domain_words_unify_shop_abbreviations():

@@ -157,6 +157,24 @@ sa création (4 076 candidats en médiane). La méthode a été réglée sur un 
 Composant touché, sur 1 600 tickets récents : le bon est dans les 3 premières propositions pour **77 %** des tickets, contre
 43 % en proposant toujours les composants les plus fréquents. Détail : [`reports/ANOMALIES.md`](reports/ANOMALIES.md).
 
+## Anciens cas de réparation sur avion (`scripts/search_repairs.py`)
+
+À partir d'un constat (« corrosion sur un longeron de plancher, cadre 25 »), l'outil propose d'anciens cas comparables, avec
+la réparation faite, la position commune et un score de confiance. Données : 74 760 rapports publics de la FAA sur la
+structure d'avions régionaux (ATR, CRJ, E-Jet, ERJ-145, Dash 8), de 2019 à 2026.
+
+Mesure sur 918 constats de 2025-2026, méthode réglée sur 2023-2024 puis figée. L'outil ne voit ni la réparation, ni le même
+avion, ni les rapports plus récents.
+
+| Recherche | Un cas comparable dans les 5 premiers |
+|---|---|
+| Même chapitre ATA, plus récents d'abord (sans IA) | 13 % |
+| Sens seul (embeddings généralistes) | 38 % |
+| Mots-clés (BM25) | 46 % |
+| **Mots-clés, vocabulaire d'atelier, position, un peu de sens** | **55 %**, soit +9 points (+7 à +12) |
+
+**Sur les seuls ATR (63 constats), aucun écart n'est établi.** Détail et limites : [`reports/REPARATIONS.md`](reports/REPARATIONS.md).
+
 ## Ce que montrent les mesures
 
 - **Sur des tickets techniques, le sens seul ne bat pas les mots-clés.** Les noms de classes et d'erreurs sont déjà de très
@@ -249,6 +267,10 @@ docker build -t support-agent . && docker run -p 8000:8000 -v hf-cache:/models-c
 ```
 
 ```bash
+# Anciens cas de réparation : télécharger les rapports de la FAA, calculer les vecteurs, chercher
+python scripts/fetch_sdr.py && python scripts/embed_sdr.py
+python scripts/search_repairs.py ATR "CORROSION ON FLOOR BEAM AT FRAME 25, LEFT SIDE"
+
 # Anomalies déjà résolues : télécharger les tickets, calculer les vecteurs, chercher
 python scripts/fetch_jira.py HDFS && python scripts/embed_jira.py HDFS
 python scripts/search_incidents.py HDFS --title "DataNode fails to start" --log erreur.log

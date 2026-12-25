@@ -3,7 +3,7 @@
 Requête : le constat seul, sans la réparation. Candidats : rapports plus anciens, même famille, AUTRE avion.
 Cas comparable : même chapitre, pièce, dommage et zone, lus dans des champs que la recherche ne voit pas.
     python scripts/evaluate_repairs.py --dev   # 2023-2024 : réglages
-    python scripts/evaluate_repairs.py         # 2025-2026 : mesure finale, écrit reports/repairs.json et REPARATIONS.md
+    python scripts/evaluate_repairs.py         # 2025-2026 : mesure finale, écrit reports/repairs.json
 """
 
 from __future__ import annotations
@@ -257,6 +257,9 @@ def main() -> None:
         print("confiance", np.quantile(c, [0.1, 0.5, 0.9]))
         return
     r = run(TEST, a.zone_weight, a.vector_weight, True, True, PER_FAMILY)
+    ids: dict[str, int] = {}
+    for x in r["rows"]:  # numéro anonyme : le rapport publié ne contient aucun numéro d'avion
+        x["aircraft"] = ids.setdefault(x["aircraft"], len(ids))
     resolve("reports/repairs.json").write_text(json.dumps(r, indent=1, ensure_ascii=False), encoding="utf-8")
     print("\n".join(table(r["all"])), "\n\nATR", r["atr"]["n"], "/", r["atr"]["asked"])
     print("\n".join(table(r["atr"])))
